@@ -1,5 +1,5 @@
 DirectoryIndex index.html index.php
-Options -MultiViews
+Options -MultiViews -Indexes
 
 <IfModule mod_rewrite.c>
 RewriteEngine On
@@ -7,7 +7,8 @@ RewriteEngine On
 # Block repository and hidden-directory requests.
 RewriteRule "(^|/)\.(?!well-known(?:/|$))" - [F,L]
 
-# 2027 protected work URLs. Keep these ahead of other route rules.
+# Stable work routes. SiteGround Protected URLs owns authentication.
+RewriteRule ^home-original\.html$ /work/archive/home-original.html [R=302,L,NE]
 RewriteRule ^work\.html$ /work/index.html [R=302,L,NE]
 RewriteRule ^case\-studies(?:/(.*))?$ /work/case-studies/$1 [R=302,L,NE]
 RewriteRule ^portfolio(?:/(.*))?$ /work/portfolio/$1 [R=302,L,NE]
@@ -39,14 +40,10 @@ ErrorDocument 404 /index.html
     Require all denied
 </FilesMatch>
 
-# The original comparison contains the former detailed work section.
-<Files "home-original.html">
-    AuthType Basic
-    AuthName "Van Shea Creative Work"
-    AuthBasicProvider file
-    AuthUserFile "/Library/WebServer/private/vanshea-work.htpasswd"
-    Require valid-user
-    Header always set X-Robots-Tag "noindex, nofollow, noarchive"
-    Header always set Cache-Control "private, no-store, max-age=0"
-    ErrorDocument 401 default
-</Files>
+
+
+# Indexing/cache policy only. SiteGround owns authentication for /work/.
+<IfModule mod_headers.c>
+Header always set X-Robots-Tag "noindex, nofollow, noarchive" "expr=%{REQUEST_URI} =~ m#^/work(?:/|$)#"
+Header always set Cache-Control "private, no-store, max-age=0" "expr=%{REQUEST_URI} =~ m#^/work(?:/|$)#"
+</IfModule>

@@ -21,9 +21,8 @@ Review home-values.html directly or use compare.html. The unchanged homepage is 
 ## Content placeholders
 None. The draft uses the supplied positioning, requested services, existing homepage project facts, and existing contact links. No new quantitative claims were introduced.
 
-## Approval and deployment settings
-- index.html remains byte-for-byte unchanged until you approve the new homepage. It still contains the old public narrative and work details. Full release requires replacing it with the approved proposal.
-- Protected work images on the original homepage now require authentication. Once authenticated, their old URLs redirect to the moved assets.
-- The password-file path must be set for each server in both root .htaccess and work/.htaccess.
-- Host NGINX routing and cache exclusion need verification before production release.
-- Preview files, this note, and qa/ are for review and should be excluded from the production upload.
+## Deployment settings
+- The reviewed homepage is now Build index.html. Livesite has not been changed.
+- Authentication is owned by SiteGround Protected URLs for /work/; there is no custom login form or credential in the application.
+- The former homepage content is retained in work/archive/home-original.html, with a public redirect at home-original.html for comparison links.
+- Enable HTTPS and host protection before exposing private files. Follow WORK-ACCESS-SETUP.md.

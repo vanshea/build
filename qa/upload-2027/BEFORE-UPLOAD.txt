@@ -1,5 +1,5 @@
 Upload ftp-upload contents to the Build domain document root, not a /build/ folder.
-Set AuthUserFile in .htaccess and work/.htaccess to the host absolute private password-file path before upload. No password file is included.
-Confirm NGINX forwards protected /work/ files to Apache and does not cache them.
+Enable HTTPS Enforce and protect /work/ in SiteGround Site Tools > Security > Protected URLs. Set credentials there, never in this project. Preserve SiteGround-managed work/.htaccess; this package does not include it.
+Confirm unauthenticated requests to /work/ pages, images, videos and JSON are denied by SiteGround, including through NGINX/CDN.
 After verifying the moved files and redirects, remove old remote paths in REMOVE-OLD-PATHS.txt; FTP may retain deleted files.
 This is a Build package with staging noindex and build.vanshea.com metadata. Do not upload it directly as Livesite.

@@ -1,0 +1,5 @@
+portfolio-auth.php
+portfolio-auth-lib.php
+portfolio-file.php
+.portfolio-credentials.php
+assets/home-values/access-login.js

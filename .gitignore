@@ -29,3 +29,6 @@ qa/2027/runtime/
 
 # Separate private Sites review repository, not part of the website release.
 qa/sites-values-review/
+
+# Never commit application credential files.
+.portfolio-credentials.php

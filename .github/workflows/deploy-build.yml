@@ -78,3 +78,13 @@ jobs:
             build/**
             livesite/**
             blog/**
+            work/.htaccess
+            qa/**
+            compare.html
+            home-original.html
+            **/.htpasswd*
+            **/.portfolio-*
+            **/*.md
+            **/*.py
+            **/*.sh
+            **/*.cjs

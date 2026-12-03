@@ -234,7 +234,6 @@ site.webmanifest
 sitemap.xml
 studio.html
 styles.css
-work/.htaccess
 work/access.html
 work/archive/assets/experience.html
 work/archive/assets/index.html

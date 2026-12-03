@@ -39,7 +39,6 @@ index.html
 script.js
 sitemap.xml
 studio.html
-work/.htaccess
 work/access.html
 work/archive/assets/experience.html
 work/archive/assets/index.html
@@ -345,6 +344,7 @@ work/archive/build/vanshea-creative-blog-revised-1.4.1.zip
 work/archive/build/vanshea-creative-blog-revised-1.4.2.zip
 work/archive/build/vanshea-creative-blog-revised-1.4.4.zip
 work/archive/build/work.html
+work/archive/home-original.html
 work/assets/case-studies/nami-delaware-988-campaign/billboard-thumb.webp
 work/assets/case-studies/nami-delaware-988-campaign/billboard.webp
 work/assets/case-studies/nami-delaware-988-campaign/bus-shelter-thumb.webp
