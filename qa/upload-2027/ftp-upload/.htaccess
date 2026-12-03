@@ -33,6 +33,7 @@ RewriteRule ^analytics(?:/.*)?$ / [R=302,L]
 RewriteRule ^vscimage(?:/.*)?$ / [R=302,L]
 </IfModule>
 
+ErrorDocument 401 /401.html
 ErrorDocument 404 /index.html
 
 # Credentials, review notes and repository files are never public downloads.
