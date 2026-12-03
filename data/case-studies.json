@@ -5,7 +5,7 @@
     "short_headline": "NYU curriculum alignment",
     "discipline_label": "NYU / Education",
     "year": "2020",
-    "image": "/assets/vscimage/generated/nyu-2000-1-2000x1000-thumb-760x570.webp",
+    "image": "/work/assets/vscimage/generated/nyu-2000-1-2000x1000-thumb-760x570.webp",
     "alt": "NYU information architecture curriculum materials"
   },
   {
@@ -14,9 +14,9 @@
     "short_headline": "Turn a research hunch into a patent",
     "discipline_label": "Capital One / Interaction design",
     "year": "2017",
-    "image": "/assets/vscimage/generated/capital-one-patent-figure-pdf-fullscreen-3200x1800.webp",
+    "image": "/work/assets/vscimage/generated/capital-one-patent-figure-pdf-fullscreen-3200x1800.webp",
     "alt": "Capital One gesture-interface patent figures showing interactions with a phone, television, and car display",
-    "mobile_image": "/assets/responsive/capital-one-gesture-patent-detail.webp"
+    "mobile_image": "/work/assets/responsive/capital-one-gesture-patent-detail.webp"
   },
   {
     "slug": "vanguard-innovation-lab-integration",
@@ -24,7 +24,7 @@
     "short_headline": "Bring trust into the technology decision",
     "discipline_label": "Vanguard / Experience strategy",
     "year": "2018",
-    "image": "/assets/vscimage/generated/vanguard3200x1800-fullscreen-3200x1800.webp",
+    "image": "/work/assets/vscimage/generated/vanguard3200x1800-fullscreen-3200x1800.webp",
     "alt": "Vanguard, where voice-interface research connected client experience, trust, and security strategy"
   },
   {
@@ -33,9 +33,9 @@
     "short_headline": "Create a shared operating language",
     "discipline_label": "M&T Bank / Service design",
     "year": "2019",
-    "image": "/assets/vscimage/generated/mt-bank-future-b2b-lending-board-fullscreen-3200x1800.webp",
+    "image": "/work/assets/vscimage/generated/mt-bank-future-b2b-lending-board-fullscreen-3200x1800.webp",
     "alt": "M&T Bank future-state service blueprint showing the commercial lending journey, from discovering a need to planning funding",
-    "mobile_image": "/assets/responsive/mt-bank-commercial-banking-transformation-detail.webp"
+    "mobile_image": "/work/assets/responsive/mt-bank-commercial-banking-transformation-detail.webp"
   },
   {
     "slug": "nami-delaware-988-campaign",
@@ -43,7 +43,7 @@
     "short_headline": "Make support easier",
     "discipline_label": "NAMI Delaware / Social impact",
     "year": "2026",
-    "image": "/assets/vscimage/generated/nami-988-queen-bus-fullscreen-1693x929.webp",
+    "image": "/work/assets/vscimage/generated/nami-988-queen-bus-fullscreen-1693x929.webp",
     "alt": "NAMI Delaware’s Know What to Say campaign concept on a Wilmington bus, connecting people with 988 support"
   }
 ]

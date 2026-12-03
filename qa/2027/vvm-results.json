@@ -1,0 +1,138 @@
+[
+  {
+    "width": 390,
+    "theme": "theme5",
+    "step": "3",
+    "overflow": false,
+    "rect": {
+      "x": 20,
+      "y": 980.34375,
+      "width": 335,
+      "height": 868.765625
+    },
+    "chip": "rgb(255, 250, 241)",
+    "chipText": "rgb(23, 18, 34)",
+    "issues": []
+  },
+  {
+    "width": 390,
+    "theme": "theme1",
+    "step": "3",
+    "overflow": false,
+    "rect": {
+      "x": 20,
+      "y": 980.34375,
+      "width": 335,
+      "height": 868.765625
+    },
+    "chip": "rgb(255, 250, 241)",
+    "chipText": "rgb(237, 247, 255)",
+    "issues": []
+  },
+  {
+    "width": 390,
+    "theme": "theme3",
+    "step": "3",
+    "overflow": false,
+    "rect": {
+      "x": 20,
+      "y": 980.34375,
+      "width": 335,
+      "height": 868.765625
+    },
+    "chip": "rgb(255, 250, 241)",
+    "chipText": "rgb(255, 255, 255)",
+    "issues": []
+  },
+  {
+    "width": 390,
+    "theme": "theme4",
+    "step": "3",
+    "overflow": false,
+    "rect": {
+      "x": 41,
+      "y": 1421.75,
+      "width": 293,
+      "height": 862.8125
+    },
+    "chip": "rgb(255, 250, 241)",
+    "chipText": "rgb(0, 0, 0)",
+    "issues": []
+  },
+  {
+    "width": 1440,
+    "theme": "theme5",
+    "step": "3",
+    "overflow": false,
+    "rect": {
+      "x": 75.171875,
+      "y": 1112.03125,
+      "width": 1274.65625,
+      "height": 1162.125
+    },
+    "chip": "rgb(255, 250, 241)",
+    "chipText": "rgb(23, 18, 34)",
+    "issues": []
+  },
+  {
+    "width": 1440,
+    "theme": "theme1",
+    "step": "3",
+    "overflow": false,
+    "rect": {
+      "x": 75.171875,
+      "y": 1112.03125,
+      "width": 1274.65625,
+      "height": 1162.125
+    },
+    "chip": "rgb(255, 250, 241)",
+    "chipText": "rgb(237, 247, 255)",
+    "issues": []
+  },
+  {
+    "width": 1440,
+    "theme": "theme3",
+    "step": "3",
+    "overflow": false,
+    "rect": {
+      "x": 75.171875,
+      "y": 1112.03125,
+      "width": 1274.65625,
+      "height": 1162.125
+    },
+    "chip": "rgb(255, 250, 241)",
+    "chipText": "rgb(255, 255, 255)",
+    "issues": []
+  },
+  {
+    "width": 1440,
+    "theme": "theme4",
+    "step": "3",
+    "overflow": false,
+    "rect": {
+      "x": 117.5,
+      "y": 1102.515625,
+      "width": 1190,
+      "height": 1211.890625
+    },
+    "chip": "rgb(255, 250, 241)",
+    "chipText": "rgb(0, 0, 0)",
+    "issues": []
+  },
+  {
+    "states": [
+      "1",
+      "2",
+      "3",
+      "4"
+    ],
+    "paused": true,
+    "jumped": true
+  },
+  {
+    "reduced": {
+      "classes": "vvm is-s1 is-s2 is-s3 is-s4 is-reduced",
+      "pauseHidden": true
+    }
+  }
+]

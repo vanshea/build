@@ -667,7 +667,7 @@ function refreshWorkCardState() {
 }
 
 async function readSiteImageConfig() {
-  const sources = ["/assets/vscimage/config.json"];
+  const sources = ["/work/assets/vscimage/config.json"];
 
   for (const source of sources) {
     try {
@@ -1861,4 +1861,4 @@ refreshWorkCardState();
 syncWorkTypeTabs();
 visibleWorkCards = getWorkCardsPerPage();
 applyActiveFilter();
-loadSiteImageConfig();
+if (workGrid) loadSiteImageConfig();

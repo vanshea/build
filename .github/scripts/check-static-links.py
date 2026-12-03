@@ -11,7 +11,7 @@ from html.parser import HTMLParser
 from pathlib import Path
 from urllib.parse import unquote, urljoin, urlsplit
 
-EXCLUDED = {"blog", "build", "livesite", "comingsoon", "views", "_notes",
+EXCLUDED = {"qa", "blog", "build", "livesite", "comingsoon", "views", "_notes",
             ".git", ".github", ".well-known", "node_modules", "originals", "backups"}
 OWN_HOSTS = {"vanshea.com", "www.vanshea.com", "build.vanshea.com", "audit.invalid"}
 URL_PATTERN = re.compile(r"url\(\s*(?:\"([^\"]*)\"|'([^']*)'|([^)]*))\s*\)", re.I)
@@ -97,6 +97,19 @@ def public_files(root):
 
 def exact_file(root, url_path):
     """Check exact spelling even on a case-insensitive development filesystem."""
+    # Existing homepage snapshots retain old URLs that Apache redirects.
+    rules = root / ".htaccess"
+    if rules.exists():
+        request = url_path.lstrip("/")
+        for line in rules.read_text().splitlines():
+            match = re.match(r"RewriteRule\s+(\S+)\s+(/\S*)\s+\[R=30[12],", line)
+            if not match:
+                continue
+            found = re.match(match[1], request)
+            if found:
+                target = re.sub(r"\$(\d+)", lambda m: found.group(int(m[1])) or "", match[2])
+                url_path = target
+                break
     current = root
     for part in unquote(url_path).strip("/").split("/"):
         if not part:
@@ -141,7 +154,7 @@ def check(root, origin=None):
             refs = [("css", value) for value in css_refs(raw)]
         elif suffix in {".webmanifest", ".json"}:
             refs = [("json", value) for value in json_refs(json.loads(raw))]
-            if rel == "assets/vscimage/config.json":
+            if rel in {"assets/vscimage/config.json", "work/assets/vscimage/config.json"}:
                 base = "https://audit.invalid/"
                 config = json.loads(raw)
                 refs.extend(("logo", value) for value in config.get("logos", {}).values())

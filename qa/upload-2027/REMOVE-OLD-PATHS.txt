@@ -1,0 +1,12 @@
+work.html
+case-studies
+portfolio
+assets/vscimage
+assets/case-studies
+assets/responsive
+assets/videos
+large_web_portfolio
+assets/embeds
+assets/index.html
+assets/experience.html
+build

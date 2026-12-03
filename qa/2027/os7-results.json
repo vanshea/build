@@ -1,0 +1,24 @@
+[
+  {
+    "route": "/home-values.html",
+    "theme": "theme4",
+    "width": 375,
+    "scrollWidth": 360,
+    "h1": "I lead a practice where leaders are enabled to go from their values to execution, creating informed systems and capable people.",
+    "bodyFont": "Geneva, Verdana, Tahoma, sans-serif",
+    "images": [],
+    "themeChecked": "theme4",
+    "issues": []
+  },
+  {
+    "route": "/home-values.html",
+    "theme": "theme4",
+    "width": 1440,
+    "scrollWidth": 1425,
+    "h1": "I lead a practice where leaders are enabled to go from their values to execution, creating informed systems and capable people.",
+    "bodyFont": "Geneva, Verdana, Tahoma, sans-serif",
+    "images": [],
+    "themeChecked": "theme4",
+    "issues": []
+  }
+]

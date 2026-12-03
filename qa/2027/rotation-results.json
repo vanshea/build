@@ -1,0 +1,21 @@
+[
+  {
+    "width": 375,
+    "rotation": true,
+    "stableHeight": 79.5,
+    "pause": true,
+    "next": true,
+    "issues": []
+  },
+  {
+    "width": 1440,
+    "rotation": true,
+    "stableHeight": 56.09375,
+    "pause": true,
+    "next": true,
+    "issues": []
+  },
+  {
+    "reducedMotion": true
+  }
+]

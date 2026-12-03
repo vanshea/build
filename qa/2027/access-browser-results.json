@@ -1,0 +1,90 @@
+[
+  {
+    "route": "/home-values.html",
+    "theme": "theme1",
+    "width": 375,
+    "scrollWidth": 360,
+    "h1": "Good work deserves context.",
+    "bodyFont": "\"DM Sans\", \"Open Sans\", Arial, sans-serif",
+    "images": [],
+    "themeChecked": "theme1",
+    "issues": []
+  },
+  {
+    "route": "/home-values.html",
+    "theme": "theme3",
+    "width": 375,
+    "scrollWidth": 375,
+    "h1": "Good work deserves context.",
+    "bodyFont": "\"DM Sans\", \"Open Sans\", Arial, sans-serif",
+    "images": [],
+    "themeChecked": "theme3",
+    "issues": []
+  },
+  {
+    "route": "/home-values.html",
+    "theme": "theme4",
+    "width": 375,
+    "scrollWidth": 360,
+    "h1": "Good work deserves context.",
+    "bodyFont": "Geneva, Verdana, Tahoma, sans-serif",
+    "images": [],
+    "themeChecked": "theme4",
+    "issues": []
+  },
+  {
+    "route": "/home-values.html",
+    "theme": "theme5",
+    "width": 375,
+    "scrollWidth": 360,
+    "h1": "Good work deserves context.",
+    "bodyFont": "\"DM Sans\", \"Open Sans\", Arial, sans-serif",
+    "images": [],
+    "themeChecked": "theme5",
+    "issues": []
+  },
+  {
+    "route": "/home-values.html",
+    "theme": "theme1",
+    "width": 1440,
+    "scrollWidth": 1425,
+    "h1": "Good work deserves context.",
+    "bodyFont": "\"DM Sans\", \"Open Sans\", Arial, sans-serif",
+    "images": [],
+    "themeChecked": "theme1",
+    "issues": []
+  },
+  {
+    "route": "/home-values.html",
+    "theme": "theme3",
+    "width": 1440,
+    "scrollWidth": 1440,
+    "h1": "Good work deserves context.",
+    "bodyFont": "\"DM Sans\", \"Open Sans\", Arial, sans-serif",
+    "images": [],
+    "themeChecked": "theme3",
+    "issues": []
+  },
+  {
+    "route": "/home-values.html",
+    "theme": "theme4",
+    "width": 1440,
+    "scrollWidth": 1425,
+    "h1": "Good work deserves context.",
+    "bodyFont": "Geneva, Verdana, Tahoma, sans-serif",
+    "images": [],
+    "themeChecked": "theme4",
+    "issues": []
+  },
+  {
+    "route": "/home-values.html",
+    "theme": "theme5",
+    "width": 1440,
+    "scrollWidth": 1425,
+    "h1": "Good work deserves context.",
+    "bodyFont": "\"DM Sans\", \"Open Sans\", Arial, sans-serif",
+    "images": [],
+    "themeChecked": "theme5",
+    "issues": []
+  }
+]

@@ -1,0 +1,6 @@
+home-values.html
+access.html
+work/access.html
+assets/home-values/values.css
+assets/home-values/access.css
+assets/home/van-shea-headshot-2027-small.jpg

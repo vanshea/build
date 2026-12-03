@@ -1,0 +1,177 @@
+[
+  {
+    "route": "/home-values.html",
+    "theme": "theme1",
+    "width": 375,
+    "scrollWidth": 360,
+    "h1": "I lead a practice where leaders are enabled to go from their values to execution, creating informed systems and capable people.",
+    "bodyFont": "\"DM Sans\", \"Open Sans\", Arial, sans-serif",
+    "images": [],
+    "themeChecked": "theme1",
+    "issues": []
+  },
+  {
+    "route": "/home-values.html",
+    "theme": "theme3",
+    "width": 375,
+    "scrollWidth": 375,
+    "h1": "I lead a practice where leaders are enabled to go from their values to execution, creating informed systems and capable people.",
+    "bodyFont": "\"DM Sans\", \"Open Sans\", Arial, sans-serif",
+    "images": [],
+    "themeChecked": "theme3",
+    "issues": []
+  },
+  {
+    "route": "/home-values.html",
+    "theme": "theme4",
+    "width": 375,
+    "scrollWidth": 360,
+    "h1": "I lead a practice where leaders are enabled to go from their values to execution, creating informed systems and capable people.",
+    "bodyFont": "Geneva, Verdana, Tahoma, sans-serif",
+    "images": [],
+    "themeChecked": "theme4",
+    "issues": []
+  },
+  {
+    "route": "/home-values.html",
+    "theme": "theme5",
+    "width": 375,
+    "scrollWidth": 360,
+    "h1": "I lead a practice where leaders are enabled to go from their values to execution, creating informed systems and capable people.",
+    "bodyFont": "\"DM Sans\", \"Open Sans\", Arial, sans-serif",
+    "images": [],
+    "themeChecked": "theme5",
+    "issues": []
+  },
+  {
+    "route": "/home-values.html",
+    "theme": "theme1",
+    "width": 1440,
+    "scrollWidth": 1425,
+    "h1": "I lead a practice where leaders are enabled to go from their values to execution, creating informed systems and capable people.",
+    "bodyFont": "\"DM Sans\", \"Open Sans\", Arial, sans-serif",
+    "images": [],
+    "themeChecked": "theme1",
+    "issues": []
+  },
+  {
+    "route": "/home-values.html",
+    "theme": "theme3",
+    "width": 1440,
+    "scrollWidth": 1440,
+    "h1": "I lead a practice where leaders are enabled to go from their values to execution, creating informed systems and capable people.",
+    "bodyFont": "\"DM Sans\", \"Open Sans\", Arial, sans-serif",
+    "images": [],
+    "themeChecked": "theme3",
+    "issues": []
+  },
+  {
+    "route": "/home-values.html",
+    "theme": "theme4",
+    "width": 1440,
+    "scrollWidth": 1425,
+    "h1": "I lead a practice where leaders are enabled to go from their values to execution, creating informed systems and capable people.",
+    "bodyFont": "Geneva, Verdana, Tahoma, sans-serif",
+    "images": [],
+    "themeChecked": "theme4",
+    "issues": []
+  },
+  {
+    "route": "/home-values.html",
+    "theme": "theme5",
+    "width": 1440,
+    "scrollWidth": 1425,
+    "h1": "I lead a practice where leaders are enabled to go from their values to execution, creating informed systems and capable people.",
+    "bodyFont": "\"DM Sans\", \"Open Sans\", Arial, sans-serif",
+    "images": [],
+    "themeChecked": "theme5",
+    "issues": []
+  },
+  {
+    "route": "/home-original.html",
+    "title": "DESIGN & SERVICE STRATEGY LEADER · FRACTIONAL DESIGN LEADERSHIP · HUMAN AGENCY & AI GOVERNANCE | Van Shea Creative",
+    "brokenImages": [],
+    "issues": []
+  },
+  {
+    "route": "/work/",
+    "title": "Service Design Portfolio & Case Studies | Van Shea Creative",
+    "brokenImages": [],
+    "issues": []
+  },
+  {
+    "route": "/work/case-studies/",
+    "title": "Service Design and UX Case Studies | Van Shea Creative",
+    "brokenImages": [],
+    "issues": [
+      "404 http://127.0.0.1:8766/api/analytics/config",
+      "404 http://127.0.0.1:8766/api/analytics/config"
+    ]
+  },
+  {
+    "route": "/work/case-studies/mt-bank-commercial-banking-transformation/",
+    "title": "M&T Bank commercial banking transformation | Van Shea Creative",
+    "brokenImages": [],
+    "issues": []
+  },
+  {
+    "route": "/work/portfolio/v1-gallery/",
+    "title": "Gallery | Portfolio studies | Van Shea Creative",
+    "brokenImages": [],
+    "issues": []
+  },
+  {
+    "route": "/experience.html",
+    "title": "Design Leadership Experience and Résumé | Van Shea Creative",
+    "brokenImages": [],
+    "issues": []
+  },
+  {
+    "route": "/aidesign/",
+    "title": "Human-Centered AI Design and Prototypes | Van Shea Creative",
+    "brokenImages": [],
+    "issues": [
+      "404 http://127.0.0.1:8766/api/analytics/config"
+    ]
+  },
+  {
+    "route": "/compare.html",
+    "outer": 375,
+    "scrollWidth": 360,
+    "frames": [
+      375,
+      375
+    ],
+    "stacked": "true"
+  },
+  {
+    "route": "/compare.html",
+    "outer": 375,
+    "scrollWidth": 360,
+    "frames": [
+      1440,
+      1440
+    ],
+    "stacked": "true"
+  },
+  {
+    "route": "/compare.html",
+    "outer": 1440,
+    "scrollWidth": 1425,
+    "frames": [
+      375,
+      375
+    ],
+    "stacked": "false"
+  },
+  {
+    "route": "/compare.html",
+    "outer": 1440,
+    "scrollWidth": 1440,
+    "frames": [
+      1440,
+      1440
+    ],
+    "stacked": "false"
+  }
+]

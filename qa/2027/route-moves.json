@@ -1,0 +1,14 @@
+{
+  "work.html": "work/index.html",
+  "case-studies": "work/case-studies",
+  "portfolio": "work/portfolio",
+  "assets/vscimage": "work/assets/vscimage",
+  "assets/case-studies": "work/assets/case-studies",
+  "assets/responsive": "work/assets/responsive",
+  "assets/videos": "work/assets/videos",
+  "large_web_portfolio": "work/large_web_portfolio",
+  "assets/embeds": "work/assets/embeds",
+  "assets/index.html": "work/archive/assets/index.html",
+  "assets/experience.html": "work/archive/assets/experience.html",
+  "build": "work/archive/build"
+}

@@ -1,0 +1,186 @@
+[
+  {
+    "path": "/home-original.html",
+    "authenticated": false,
+    "status": 401,
+    "location": null,
+    "robots": "noindex, nofollow, noarchive",
+    "cache": "private, no-store, max-age=0"
+  },
+  {
+    "path": "/home-original.html",
+    "authenticated": true,
+    "status": 200,
+    "location": null,
+    "robots": "noindex, nofollow, noarchive",
+    "cache": "private, no-store, max-age=0"
+  },
+  {
+    "path": "/home-values.html",
+    "authenticated": false,
+    "status": 200,
+    "location": null,
+    "robots": null,
+    "cache": null
+  },
+  {
+    "path": "/compare.html",
+    "authenticated": false,
+    "status": 200,
+    "location": null,
+    "robots": null,
+    "cache": null
+  },
+  {
+    "path": "/work/",
+    "authenticated": false,
+    "status": 401,
+    "location": null,
+    "robots": "noindex, nofollow, noarchive",
+    "cache": "private, no-store, max-age=0"
+  },
+  {
+    "path": "/work/",
+    "authenticated": true,
+    "status": 200,
+    "location": null,
+    "robots": "noindex, nofollow, noarchive",
+    "cache": "private, no-store, max-age=0"
+  },
+  {
+    "path": "/work/case-studies/mt-bank-commercial-banking-transformation/",
+    "authenticated": false,
+    "status": 401,
+    "location": null,
+    "robots": "noindex, nofollow, noarchive",
+    "cache": "private, no-store, max-age=0"
+  },
+  {
+    "path": "/work/case-studies/mt-bank-commercial-banking-transformation/",
+    "authenticated": true,
+    "status": 200,
+    "location": null,
+    "robots": "noindex, nofollow, noarchive",
+    "cache": "private, no-store, max-age=0"
+  },
+  {
+    "path": "/work/assets/vscimage/config.json",
+    "authenticated": false,
+    "status": 401,
+    "location": null,
+    "robots": "noindex, nofollow, noarchive",
+    "cache": "private, no-store, max-age=0"
+  },
+  {
+    "path": "/work/assets/vscimage/config.json",
+    "authenticated": true,
+    "status": 200,
+    "location": null,
+    "robots": "noindex, nofollow, noarchive",
+    "cache": "private, no-store, max-age=0"
+  },
+  {
+    "path": "/work/assets/vscimage/generated/vanguard3200x1800-fullscreen-3200x1800.webp",
+    "authenticated": false,
+    "status": 401,
+    "location": null,
+    "robots": "noindex, nofollow, noarchive",
+    "cache": "private, no-store, max-age=0"
+  },
+  {
+    "path": "/work/assets/videos/mt_movie.mp4",
+    "authenticated": false,
+    "status": 401,
+    "location": null,
+    "robots": "noindex, nofollow, noarchive",
+    "cache": "private, no-store, max-age=0"
+  },
+  {
+    "path": "/work/assets/videos/mt_movie.mp4",
+    "authenticated": true,
+    "status": 200,
+    "location": null,
+    "robots": "noindex, nofollow, noarchive",
+    "cache": "private, no-store, max-age=0"
+  },
+  {
+    "path": "/work/portfolio/",
+    "authenticated": false,
+    "status": 401,
+    "location": null,
+    "robots": "noindex, nofollow, noarchive",
+    "cache": "private, no-store, max-age=0"
+  },
+  {
+    "path": "/work/portfolio/",
+    "authenticated": true,
+    "status": 200,
+    "location": null,
+    "robots": "noindex, nofollow, noarchive",
+    "cache": "private, no-store, max-age=0"
+  },
+  {
+    "path": "/work/archive/build/work.html",
+    "authenticated": false,
+    "status": 401,
+    "location": null,
+    "robots": "noindex, nofollow, noarchive",
+    "cache": "private, no-store, max-age=0"
+  },
+  {
+    "path": "/work/.htaccess",
+    "authenticated": true,
+    "status": 403,
+    "location": null,
+    "robots": "noindex, nofollow, noarchive",
+    "cache": "private, no-store, max-age=0"
+  },
+  {
+    "path": "/.git/config",
+    "authenticated": false,
+    "status": 403,
+    "location": null,
+    "robots": null,
+    "cache": null
+  },
+  {
+    "path": "/qa/2027/runtime/connection.json",
+    "authenticated": false,
+    "status": 403,
+    "location": null,
+    "robots": null,
+    "cache": null
+  },
+  {
+    "path": "/work.html",
+    "authenticated": false,
+    "status": 302,
+    "location": "http://127.0.0.1:8766/work/index.html",
+    "robots": null,
+    "cache": null
+  },
+  {
+    "path": "/case-studies/",
+    "authenticated": false,
+    "status": 302,
+    "location": "http://127.0.0.1:8766/work/case-studies/",
+    "robots": null,
+    "cache": null
+  },
+  {
+    "path": "/portfolio/",
+    "authenticated": false,
+    "status": 302,
+    "location": "http://127.0.0.1:8766/work/portfolio/",
+    "robots": null,
+    "cache": null
+  },
+  {
+    "path": "/assets/vscimage/config.json",
+    "authenticated": false,
+    "status": 302,
+    "location": "http://127.0.0.1:8766/work/assets/vscimage/config.json",
+    "robots": null,
+    "cache": null
+  }
+]

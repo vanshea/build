@@ -1,0 +1,5 @@
+Upload ftp-upload contents to the Build domain document root, not a /build/ folder.
+Set AuthUserFile in .htaccess and work/.htaccess to the host absolute private password-file path before upload. No password file is included.
+Confirm NGINX forwards protected /work/ files to Apache and does not cache them.
+After verifying the moved files and redirects, remove old remote paths in REMOVE-OLD-PATHS.txt; FTP may retain deleted files.
+This is a Build package with staging noindex and build.vanshea.com metadata. Do not upload it directly as Livesite.

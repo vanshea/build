@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>Homepage comparison | Van Shea Creative</title>
+<link rel="icon" href="/fav-icon/favicon.ico">
+<link rel="stylesheet" href="/assets/home-values/compare.css?v=20261203">
+<script src="/assets/home-values/compare.js?v=20261203" defer></script>
+</head>
+<body>
+<header>
+  <h1>Homepage comparison</h1>
+  <div class="controls">
+    <fieldset><legend>Preview width</legend>
+      <label><input type="radio" name="width" value="1440" checked> Desktop 1440px</label>
+      <label><input type="radio" name="width" value="375"> Mobile 375px</label>
+    </fieldset>
+    <button id="stack" type="button" aria-pressed="false">Stack previews</button>
+  </div>
+  <p>Each preview scrolls independently. Desktop previews scale to fit. Open a page full-screen to review text at its actual size.</p>
+</header>
+<main class="previews" id="previews">
+  <section aria-labelledby="original-label">
+    <div class="preview-heading"><h2 id="original-label">Original: Human Agency</h2><a href="/home-original.html" target="_blank" rel="noopener">Open original full-screen<span class="sr-only"> (opens in a new tab)</span></a></div>
+    <div class="frame-window"><iframe src="/home-original.html" title="Original Human Agency homepage" width="1440" height="980"></iframe></div>
+  </section>
+  <section aria-labelledby="values-label">
+    <div class="preview-heading"><h2 id="values-label">New: Values Driven</h2><a href="/home-values.html" target="_blank" rel="noopener">Open new page full-screen<span class="sr-only"> (opens in a new tab)</span></a></div>
+    <div class="frame-window"><iframe src="/home-values.html" title="New Values Driven homepage" width="1440" height="980"></iframe></div>
+  </section>
+</main>
+</body>
+</html>

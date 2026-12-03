@@ -46,11 +46,11 @@
   const initialize = () => {
     root.classList.add('js');
     // Keep localhost /build/ review inside its static tree; production stays root-relative.
-    if (location.pathname.startsWith('/build/')) {
+    if (location.pathname.startsWith('/work/archive/build/')) {
       document.querySelectorAll('a[href^="/"]').forEach(link => {
         const href = link.getAttribute('href');
         if (!/^\/(?:build|blog|api)(?:\/|$)/.test(href) && !href.startsWith('//')) {
-          link.setAttribute('href', '/build' + href);
+          link.setAttribute('href', '/work/archive/build' + href);
         }
       });
     }

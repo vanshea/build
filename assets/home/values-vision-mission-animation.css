@@ -1,0 +1,202 @@
+/*
+ * Values → Vision → Mission — isometric process animation
+ * Van Shea Creative · home-2027 · Wild palette
+ * Three colors on cream: pink = Values, cyan = Vision, lime = Mission. Ink for line and type.
+ */
+.vvm {
+  --vvm-values: var(--panel, #d96b96);
+  --vvm-vision: var(--button, #39b8e8);
+  --vvm-mission: var(--accent, #d2ff00);
+  --vvm-ink: var(--ink, #171222);
+  --vvm-cream: var(--bg, #fff7eb);
+  --vvm-plinth: var(--input-bg, #fffaf1);
+  --vvm-ease: cubic-bezier(.2, .8, .2, 1);
+
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: var(--space-5, 32px);
+  max-width: var(--container-max, 1288px);
+  margin: 0 auto;
+  padding: var(--space-6, 48px) 0;
+  color: var(--vvm-ink);
+  font-family: var(--font-sans, "DM Sans", Arial, sans-serif);
+}
+/* animation on top, full content width; copy centered underneath */
+.vvm-stage { order: 1; width: 100%; min-width: 0; }
+.vvm-copy { order: 2; width: 100%; max-width: 760px; text-align: center; }
+.vvm-svg { display: block; width: 100%; height: auto; max-height: min(640px, 72vh); margin: 0 auto; overflow: visible; }
+.vvm-steps h3, .vvm-steps p { text-wrap: balance; }
+.vvm-controls { justify-content: center; }
+
+/* ---------- copy ---------- */
+.vvm-eyebrow {
+  margin: 0 0 var(--space-3, 16px);
+  font-size: 12px; font-weight: 700; letter-spacing: .14em; text-transform: uppercase;
+}
+.vvm-steps { display: grid; margin: 0; padding: 0; list-style: none; }
+.vvm-steps > li {
+  grid-area: 1 / 1;
+  opacity: 0; transform: translateY(12px); visibility: hidden;
+  transition: opacity .5s var(--vvm-ease), transform .5s var(--vvm-ease), visibility 0s .5s;
+}
+.vvm-steps > li.is-active {
+  opacity: 1; transform: none; visibility: visible;
+  transition: opacity .6s var(--vvm-ease) .15s, transform .6s var(--vvm-ease) .15s, visibility 0s;
+}
+.vvm-num {
+  display: inline-block; margin-bottom: var(--space-3, 16px); padding: 2px 10px;
+  font-size: 12px; font-weight: 700; letter-spacing: .14em; text-transform: uppercase;
+  border: 2px solid var(--vvm-ink);
+}
+.vvm-steps li:nth-child(1) .vvm-num { background: var(--vvm-values); }
+.vvm-steps li:nth-child(2) .vvm-num { background: var(--vvm-vision); }
+.vvm-steps li:nth-child(3) .vvm-num { background: var(--vvm-mission); }
+.vvm-steps li:nth-child(4) .vvm-num { background: var(--vvm-cream); }
+.vvm-steps h3 {
+  margin: 0 0 var(--space-3, 16px);
+  font-family: var(--font-serif, "DM Serif Display", Georgia, serif);
+  font-weight: 400; font-size: clamp(30px, 3.2vw, 46px); line-height: 1.12; letter-spacing: -.02em;
+}
+.vvm-steps p { margin: 0 auto; font-size: 17px; line-height: 1.72; letter-spacing: -.012em; max-width: 34em; }
+.vvm-cta {
+  display: inline-block; margin-top: var(--space-4, 24px); padding: 14px 26px;
+  background: var(--button, #39b8e8); color: var(--button-ink, #171222);
+  border: 2px solid var(--button-edge, #d96b96);
+  font-weight: 700; font-size: 16px; letter-spacing: .045em; text-decoration: none;
+  transition: transform .18s ease;
+}
+.vvm-cta:hover { transform: translateY(-2px); }
+.vvm-cta:focus-visible, .vvm-controls button:focus-visible { outline: 3px solid var(--focus, #144dff); outline-offset: 4px; }
+
+/* ---------- controls ---------- */
+.vvm-controls { display: flex; flex-wrap: wrap; gap: 8px; margin-top: var(--space-5, 32px); }
+.vvm-controls button {
+  appearance: none; cursor: pointer; padding: 6px 12px;
+  background: transparent; color: var(--vvm-ink); border: 1px solid var(--line, #2b2332);
+  font: 700 12px/1.4 var(--font-sans, "DM Sans", Arial, sans-serif); letter-spacing: .1em; text-transform: uppercase;
+}
+.vvm-controls button[aria-current="step"] { background: var(--vvm-ink); color: var(--vvm-cream); }
+.vvm-controls button[data-vvm-pause] { margin-left: 12px; }
+.vvm-progress { height: 4px; margin-top: var(--space-5, 32px); background: rgba(23, 18, 34, .1); overflow: hidden; }
+.vvm-progress span { display: block; height: 100%; width: 0; background: var(--vvm-ink); }
+.vvm[data-step="1"] .vvm-progress span { width: 25%; }
+.vvm[data-step="2"] .vvm-progress span { width: 50%; }
+.vvm[data-step="3"] .vvm-progress span { width: 75%; }
+.vvm[data-step="4"] .vvm-progress span { width: 100%; }
+.vvm-progress span { transition: width .8s var(--vvm-ease); }
+
+/* ---------- icon controls (opt-in: .vvm-controls--icons) ---------- */
+.vvm-ico { display: none; }
+.vvm-controls--icons { gap: 4px 20px; }
+.vvm-controls--icons button {
+  display: inline-flex; align-items: center; gap: 8px;
+  padding: 6px 2px; border: 0; background: none; color: var(--vvm-ink);
+}
+.vvm-controls--icons .vvm-ico {
+  display: block; width: 22px; height: 22px; flex: none;
+  fill: none; stroke: currentColor; stroke-width: 1.6; stroke-linejoin: round; stroke-linecap: round;
+}
+.vvm-controls--icons .vvm-ico-fill { fill: none; transition: fill .3s ease; }
+.vvm-controls--icons button span { padding-bottom: 2px; border-bottom: 2px solid transparent; }
+.vvm-controls--icons button:hover span { border-bottom-color: currentColor; }
+.vvm-controls--icons button[aria-current="step"] { background: none; color: var(--vvm-ink); }
+.vvm-controls--icons button[aria-current="step"] span { border-bottom-color: var(--vvm-ink); }
+.vvm-controls--icons [data-vvm-goto="1"][aria-current="step"] .vvm-ico-fill { fill: var(--vvm-values); }
+.vvm-controls--icons [data-vvm-goto="2"][aria-current="step"] .vvm-ico-fill { fill: var(--vvm-vision); }
+.vvm-controls--icons [data-vvm-goto="3"][aria-current="step"] .vvm-ico-fill { fill: var(--vvm-mission); }
+.vvm-controls--icons [data-vvm-goto="4"][aria-current="step"] .vvm-ico-fill { fill: var(--vvm-cream); }
+.vvm-controls--icons .vvm-ico-play { display: none; fill: currentColor; }
+.vvm-controls--icons [data-vvm-pause][aria-pressed="true"] .vvm-ico-play { display: inline; }
+.vvm-controls--icons [data-vvm-pause][aria-pressed="true"] .vvm-ico-pause { display: none; }
+.vvm-controls--icons button[data-vvm-pause] { margin-left: 12px; padding-left: 20px; border-left: 1px solid var(--line, #2b2332); }
+
+/* ---------- scene: shared ---------- */
+.vvm-grid line { stroke: var(--vvm-ink); stroke-opacity: .07; stroke-width: 1; }
+.vvm-face, .vvm-gem { stroke: var(--vvm-ink); stroke-width: 1.6; stroke-linejoin: round; }
+.vvm-shade { fill: var(--vvm-ink); stroke: none; pointer-events: none; }
+.vvm-shade--l { fill-opacity: .1; }
+.vvm-shade--r { fill-opacity: .24; }
+.vvm-c-plinth .vvm-face { fill: var(--vvm-plinth); }
+.vvm-c-values .vvm-face { fill: var(--vvm-values); }
+.vvm-c-vision .vvm-face, .vvm-gem { fill: var(--vvm-vision); }
+.vvm-c-mission .vvm-face { fill: var(--vvm-mission); }
+.vvm-ray { stroke: var(--vvm-ink); stroke-width: 2.4; stroke-linecap: round; }
+.vvm-chip { fill: var(--vvm-plinth); stroke: var(--vvm-ink); stroke-width: 1.6; }
+.vvm-chip-lead { stroke: var(--vvm-ink); stroke-width: 1.4; }
+.vvm-chip-dot { fill: var(--vvm-ink); }
+.vvm-word text { fill: var(--vvm-ink); font: 700 14px var(--font-sans, "DM Sans", Arial, sans-serif); letter-spacing: .02em; }
+.vvm-tag rect { fill: var(--vvm-ink); }
+.vvm-tag text { fill: var(--vvm-cream); font: 700 12px var(--font-sans, "DM Sans", Arial, sans-serif); letter-spacing: .14em; }
+.vvm-vshadow { fill: var(--vvm-ink); fill-opacity: .06; }
+.vvm-sight { fill: none; stroke: var(--vvm-ink); stroke-width: 1.6; stroke-dasharray: 3 7; stroke-linecap: round; }
+.vvm-loop-under { fill: none; stroke: var(--vvm-ink); stroke-width: 9; stroke-linecap: round; }
+.vvm-loop-line { fill: none; stroke: var(--vvm-mission); stroke-width: 5; stroke-linecap: round; stroke-dasharray: 14 10; }
+.vvm-arrowhead { fill: var(--vvm-mission); stroke: var(--vvm-ink); stroke-width: 1.4; }
+.vvm-travel-path { fill: none; stroke: none; }
+.vvm-traveler { fill: var(--vvm-ink); stroke: var(--vvm-cream); stroke-width: 2.5; }
+
+/* ---------- scene: hidden until its step ---------- */
+.vvm-box, .vvm-word, .vvm-tag, .vvm-vision, .vvm-sight, .vvm-loop, .vvm-traveler {
+  transition: opacity .6s var(--vvm-ease), transform .8s var(--vvm-ease);
+  transition-delay: var(--d, 0s);
+}
+.vvm-values .vvm-box, .vvm-stair { opacity: 0; transform: translateY(46px); }
+.vvm-word, .vvm-tag { opacity: 0; transform: translateY(8px); }
+.vvm-vision { opacity: 0; transform: translateY(-36px); }
+.vvm-sight { opacity: 0; stroke-dashoffset: 300; }
+.vvm-loop { opacity: 0; }
+.vvm-loop-line { stroke-dashoffset: 0; }
+.vvm-traveler { opacity: 0; }
+
+/* step 1 · values rise */
+.vvm.is-s1 .vvm-values .vvm-box,
+.vvm.is-s1 .vvm-values .vvm-word,
+.vvm.is-s1 .vvm-tag--values { opacity: 1; transform: none; }
+.vvm.is-s1 .vvm-tag--values { transition-delay: 1.4s; }
+
+/* step 2 · vision appears above, values look toward it */
+.vvm.is-s2 .vvm-vision { opacity: 1; transform: none; transition-duration: .9s, 1.4s; }
+.vvm.is-s2 .vvm-tag--vision { opacity: 1; transform: none; transition-delay: 1.1s; }
+.vvm.is-s2 .vvm-sight { opacity: 1; stroke-dashoffset: 0; transition: opacity .4s ease 1s, stroke-dashoffset 1.6s var(--vvm-ease) 1s; }
+.vvm.is-s2 .vvm-vfloat { animation: vvm-float 5s ease-in-out 1.5s infinite; }
+.vvm.is-s2 .vvm-beacon .vvm-ray { animation: vvm-pulse 2.4s ease-in-out 1.2s infinite; }
+
+/* step 3 · the mission builds as stairs, then loops back as daily actions */
+.vvm.is-s3 .vvm-stair { opacity: 1; transform: none; }
+.vvm.is-s3 .vvm-tag--mission { opacity: 1; transform: none; transition-delay: 1.6s; }
+.vvm.is-s3 .vvm-sight { opacity: 0; transition-delay: 0s; }
+.vvm.is-s3 .vvm-loop { opacity: 1; transition-delay: 2.1s; }
+.vvm.is-s3 .vvm-tag--loop { opacity: 1; transform: none; transition-delay: 2.6s; }
+.vvm.is-s3 .vvm-loop-line { animation: vvm-flow 1.1s linear infinite; }
+.vvm.is-s3 .vvm-traveler { opacity: 1; transition-delay: 2.4s; }
+
+/* step 4 · the values glow: where it all starts */
+.vvm.is-s4 .vvm-cube { animation: vvm-nudge 2.8s var(--vvm-ease) .4s infinite; }
+.vvm.is-s4 .vvm-cube:nth-of-type(3) { animation-delay: .6s; }
+.vvm.is-s4 .vvm-cube:nth-of-type(4) { animation-delay: .8s; }
+.vvm.is-s4 .vvm-mission, .vvm.is-s4 .vvm-vision { opacity: .55; }
+.vvm-mission { transition: opacity .8s ease; }
+
+/* loop reset */
+.vvm.is-reset .vvm-stage { opacity: 0; transition: opacity .5s ease; }
+.vvm-stage { transition: opacity .5s ease; }
+
+/* paused */
+.vvm.is-paused *, .vvm.is-paused *::before { animation-play-state: paused !important; }
+
+@keyframes vvm-float { 0%, 100% { transform: translateY(0); } 50% { transform: translateY(-8px); } }
+@keyframes vvm-pulse { 0%, 100% { opacity: 1; } 50% { opacity: .25; } }
+@keyframes vvm-flow { to { stroke-dashoffset: -24; } }
+@keyframes vvm-nudge { 0%, 60%, 100% { transform: translateY(0); } 20% { transform: translateY(-7px); } }
+
+/* ---------- reduced motion: the whole diagram, still ---------- */
+@media (prefers-reduced-motion: reduce) {
+  .vvm *, .vvm *::before { animation: none !important; transition: none !important; }
+}
+.vvm.is-reduced .vvm-traveler { opacity: 1; }
+
+/* ---------- small screens ---------- */
+@media (max-width: 860px) {
+  .vvm { gap: var(--space-4, 24px); padding: var(--space-5, 32px) 0; }
+}

@@ -11,6 +11,8 @@
 502.html
 503.html
 README.md
+WORK-ACCESS-SETUP.md
+access.html
 aidesign/Contact Prototype (standalone).html
 aidesign/experiments/index.html
 aidesign/experiments/stock-performance-test/index.html
@@ -133,6 +135,7 @@ assets/home-2027/van-shea-headshot-2027.png
 assets/home-2027/van-shea-portrait.webp
 assets/home-2027/wave-05-morph.svg
 assets/home-2027/wave-05-static.svg
+assets/home-values/
 assets/icons/android-chrome-192x192.png
 assets/icons/android-chrome-512x512.png
 assets/icons/apple-touch-icon.png
@@ -283,6 +286,7 @@ case-studies/mt-bank-commercial-banking-transformation/index.html
 case-studies/nami-delaware-988-campaign/index.html
 case-studies/nyu-curriculum-alignment/index.html
 case-studies/vanguard-innovation-lab-integration/index.html
+compare.html
 experience.html
 fav-icon/android-chrome-192x192.png
 fav-icon/android-chrome-512x512.png
@@ -314,6 +318,9 @@ favicon-32x32.png
 favicon-48x48.png
 favicon.ico
 favicon.svg
+home-original.html
+home-values.html
+homepage-changes.md
 index.html
 large_web_portfolio/NFT.webp
 large_web_portfolio/airdolly.png
@@ -337,9 +344,11 @@ large_web_portfolio/wl1900x1600.webp
 large_web_portfolio/wl3200x1800.webp
 large_web_portfolio/wl715x57.webp
 portfolio/
+qa/.htaccess
 robots.txt
 script.js
 site.webmanifest
 sitemap.xml
 styles.css
 work.html
+work/

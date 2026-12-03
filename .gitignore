@@ -20,3 +20,12 @@ blog/
 php_errorlog
 log42626
 FileZilla.xml
+
+# Never commit server credentials or local verification output.
+*.htpasswd
+.htpasswd
+.work-auth*
+qa/2027/runtime/
+
+# Separate private Sites review repository, not part of the website release.
+qa/sites-values-review/
