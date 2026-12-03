@@ -1,10 +1,11 @@
 /* Scoped to the 2027 proposal; the original homepage keeps its existing styles. */
 .values-home { overflow-wrap: break-word; }
-.values-home .values-hero { padding-block:clamp(48px,7vw,104px); }
+.values-home .values-hero { padding-block:clamp(48px,7vw,104px) clamp(24px,3vw,40px); }
 .values-home .values-hero .hero-content { width:min(1288px,89.45%); max-width:1100px; }
 .values-home .values-hero h1 { max-width:24ch; margin-inline:auto; text-wrap:balance; }
 .values-home .values-support { max-width:55ch; margin:24px auto 32px; font-size:clamp(1rem,1.3vw,1.25rem); line-height:1.65; }
 .values-home .values-section { padding-block:clamp(36px,5vw,72px); border-top:1px solid var(--line); }
+.values-home .values-section[aria-labelledby="values-title"] { border-top:0; padding-top:clamp(16px,2vw,24px); }
 .values-home .values-section h2 { margin-block:0 28px; text-wrap:balance; }
 .values-home .values-grid { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:32px; }
 .values-home .values-services { grid-template-columns:repeat(2,minmax(0,1fr)); }
@@ -77,3 +78,20 @@
 .values-home .vvm-controls button{min-height:44px}
 .values-home .vvm-controls button[hidden]{display:none!important}
 .values-home .vvm.vvm-offscreen *{animation-play-state:paused!important}
+
+/* Consistent sizing for company logos. */
+.values-home .values-work .values-work-logo { display:flex; align-items:center; justify-content:center; width:220px; max-width:100%; height:96px; padding:16px 20px; margin-bottom:16px; box-sizing:border-box; background:transparent; }
+.values-work-logo img { display:block; width:auto; height:auto; max-width:100%; max-height:64px; object-fit:contain; }
+
+/* Experience logos, centered at every viewport size. */
+.values-home .work-logos { border:0; border-top:1px solid var(--line); }
+.work-logos .values-work { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); align-items:center; gap:clamp(24px,4vw,64px); margin:0; }
+.work-logos .values-work li { display:flex; justify-content:center; padding:0; border:0; min-width:0; }
+.values-home .work-logos .values-work-logo { width:100%; max-width:320px; height:140px; padding:12px; margin:0; }
+.work-logos .values-work-logo img { width:100%; max-height:112px; }
+:root[data-theme="theme4"]:not(#vsc-x) .values-home .values-section.work-logos { border:0!important; border-top:1px solid var(--line)!important; box-shadow:none!important; background:transparent!important; }
+@media(max-width:700px) { .work-logos .values-work { grid-template-columns:1fr; gap:24px; } }
+
+.values-home #values-title { text-align:center; }
+
+.work-logos .values-credentials { margin-top:32px; }
