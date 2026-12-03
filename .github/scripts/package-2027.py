@@ -9,7 +9,7 @@ excluded = {'.DS_Store', '.well-known', '__MACOSX', '_notes', 'log42626', 'blog'
 source_only = {'.md','.py','.sh','.log','.php','.ejs','.sql','.pem','.key','.tar','.gz','.zip'}
 def omit(p):
  if p == root / "work/.htaccess": return True
- return p.name in excluded or p.name.startswith(('.git','._','.env','.work-auth')) or p.suffix.lower() in source_only or 'htpasswd' in p.name.lower() or p.name in {'home-original.html','compare.html'}
+ return p.name in excluded or p.name.startswith(('.git','._','.env','.work-auth')) or p.suffix.lower() in source_only or 'htpasswd' in p.name.lower() or (p.parent == root and p.name in {'home-original.html','compare.html','home-values.html'})
 # Only replace this script's generated upload directory.
 if target.exists(): shutil.rmtree(target)
 target.mkdir(parents=True)
