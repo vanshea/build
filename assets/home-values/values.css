@@ -124,3 +124,6 @@ html:root body.values-homepage main#main :is(h1,h2,h3) {
   .values-homepage .home-footer .theme-control { width:100%; max-width:100%; min-inline-size:0; margin-inline:0; box-sizing:border-box; }
   .values-homepage .home-footer .theme-control label { min-width:0; max-width:100%; box-sizing:border-box; }
 }
+
+.values-homepage .values-story { margin:16px 0 0; font-size:1rem; line-height:1.5; }
+.values-homepage .values-story a { text-underline-offset:.2em; }
