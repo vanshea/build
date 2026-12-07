@@ -110,3 +110,17 @@ html:root body.values-homepage main#main :is(h1,h2,h3) {
   text-wrap:balance;
 }
 .values-homepage .values-support { font-family:var(--sans); font-size:clamp(1.125rem,1rem + .5vw,1.5rem); line-height:1.5; }
+
+/* PDF review: halve the mobile animation's unused copy space. */
+@media(max-width:860px) {
+  .values-homepage .vvm-steps { display:block; position:relative; height:var(--vvm-mobile-copy-height,auto); }
+  .values-homepage .vvm-steps > li { position:absolute; top:0; left:0; width:100%; }
+  .values-homepage .vvm-steps > li.is-active { position:relative; }
+  .values-homepage .vvm-progress { margin-top:16px; }
+}
+/* A fieldset's intrinsic minimum width must not push the tray off-screen. */
+@media(max-width:600px) {
+  .values-homepage .home-footer .view-controls { width:100%; max-width:100%; min-width:0; padding-inline:12px; box-sizing:border-box; }
+  .values-homepage .home-footer .theme-control { width:100%; max-width:100%; min-inline-size:0; margin-inline:0; box-sizing:border-box; }
+  .values-homepage .home-footer .theme-control label { min-width:0; max-width:100%; box-sizing:border-box; }
+}
