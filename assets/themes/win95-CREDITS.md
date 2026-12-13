@@ -1,0 +1,6 @@
+# Win95 theme credits
+
+- **W95FA**, Alina Sava / FontsArena, unmodified publisher WOFF2 (7,880 bytes). Source: https://fontsarena.com/w95fa-by-alina-sava/ ; download https://fontsarena.com/wp-content/uploads/2020/01/W95FA.zip . Licensed under **SIL Open Font License 1.1**. The supplied license is preserved at `../fonts/W95FA-OFL.txt`. The publisher explicitly identifies the font and author and grants personal and commercial use under OFL. The ZIP's license header contains unfilled template copyright fields; this is retained verbatim, not silently rewritten.
+- **Pixel icons**, original SVG artwork created for Van Shea Creative for this theme: document, folder, globe, computer, VSC-inspired chevron emblem, minimize, maximize, close, and scroll arrows. No Microsoft icons or bitmaps were copied. The VSC emblem is based on the site's owner-provided chevron mark, not the Windows flag.
+- **CSS and JavaScript**, original implementation for this site. No 98.css library or fonts were included. W95FA was selected because its publisher provides an explicit OFL grant and a ready-made WOFF2; other font candidates were not needed.
+- No Microsoft font files, Marlett glyphs, Windows flag, Windows wordmark, or OS-extracted images are shipped. Arial/Helvetica are browser/system fallbacks only and are not bundled.

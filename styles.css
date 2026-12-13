@@ -2240,10 +2240,6 @@ textarea:focus {
   filter: brightness(0);
 }
 
-:root[data-theme="theme1"] .brand-logo {
-  filter: none;
-}
-
 
 
 :root[data-theme="theme3"] .brand-logo {
@@ -2251,13 +2247,6 @@ textarea:focus {
 }
 
 @media (prefers-color-scheme: dark) {
-  :root[data-theme="theme1"] .brand-logo {
-    filter: invert(1);
-  }
-
-  :root[data-theme="theme1"] .brand-logo.uses-dark-browser-logo {
-    filter: none;
-  }
 }
 
 :root[data-theme="theme4"] .nav a {
@@ -2521,17 +2510,6 @@ textarea:focus {
   color: #0b0710;
   letter-spacing: 0;
   text-transform: none;
-}
-
-:root[data-theme="theme1"] .site-header .theme-switcher-mini .theme-slider-shell::after {
-  border-color: rgba(255, 255, 255, 0.86);
-  background:
-    radial-gradient(circle at 34% 24%, rgba(255, 255, 255, 0.96), transparent 8px),
-    linear-gradient(135deg, #ffffff, #c7ecff);
-  box-shadow:
-    inset 0 1px 0 rgba(255, 255, 255, 0.56),
-    0 0 0 1px rgba(18, 32, 51, 0.18),
-    0 5px 14px rgba(10, 132, 255, 0.28);
 }
 
 
@@ -2905,16 +2883,7 @@ textarea:focus {
     object-position: center;
   }
 
-  :root[data-theme="theme1"] .brand-logo {
-    content: url("assets/web_logomark_240_dark.png");
-    filter: none;
-  }
-
   @media (prefers-color-scheme: dark) {
-    :root[data-theme="theme1"] .brand-logo.uses-dark-browser-logo {
-      content: url("assets/web_logomark_240_white.png");
-      filter: none;
-    }
   }
 
   .nav-toggle {
@@ -3195,16 +3164,7 @@ textarea:focus {
     object-position: center;
   }
 
-  :root[data-theme="theme1"] .brand-logo {
-    content: url("assets/web_logomark_240_dark.png");
-    filter: none;
-  }
-
   @media (prefers-color-scheme: dark) {
-    :root[data-theme="theme1"] .brand-logo.uses-dark-browser-logo {
-      content: url("assets/web_logomark_240_white.png");
-      filter: none;
-    }
   }
 
   .brand-name {

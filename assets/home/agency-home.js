@@ -1,9 +1,10 @@
 (() => {
   'use strict';
   const root = document.documentElement;
-  const themes = ['theme1', 'theme3', 'theme4', 'theme5'];
+  const themes = ['theme2', 'theme3', 'theme4', 'theme5'];
   const key = 'vsc-site-theme-v2';
   const cookieKey = 'vsc_site_theme_v2';
+  const migrateTheme = value => value === 'theme1' ? 'theme2' : value;
   const dark = matchMedia('(prefers-color-scheme: dark)');
   const readSharedTheme = () => {
     try {
@@ -17,22 +18,24 @@
   const saveTheme = value => {
     try { localStorage.setItem(key, value); } catch {}
     try {
-      const domain = /(^|\.)vanshea\.com$/i.test(location.hostname) ? '; Domain=.vanshea.com' : '';
+      const domain = ''; // Build preferences must not change the production cookie.
       const secure = location.protocol === 'https:' ? '; Secure' : '';
       document.cookie = `${cookieKey}=${encodeURIComponent(value)}; Path=/; Max-Age=31536000; SameSite=Lax${domain}${secure}`;
     } catch {}
   };
   let theme = 'theme5';
-  try { theme = [readSharedTheme(), localStorage.getItem(key), localStorage.getItem('vsc-site-theme')].find(value => themes.includes(value)) || theme; } catch {}
+  try { theme = [localStorage.getItem(key), readSharedTheme(), localStorage.getItem('vsc-site-theme')].map(migrateTheme).find(value => themes.includes(value)) || theme; } catch {}
   const applyTheme = value => {
+    value = migrateTheme(value);
     theme = themes.includes(value) ? value : 'theme5';
     root.dataset.theme = theme;
-    const isDark = theme === 'theme3' || (theme === 'theme1' && dark.matches);
+    const isDark = theme === 'theme3';
     document.querySelectorAll('[data-theme-favicon]').forEach(link => {
       link.media = link.dataset.themeFavicon === (isDark ? 'dark' : 'light') ? 'all' : 'not all';
     });
     document.querySelectorAll('input[name="color-theme"]').forEach(input => {
       input.checked = input.value === theme;
+      input.setAttribute('aria-checked', String(input.checked));
     });
     const themeSelect = document.querySelector('select[name="theme"]');
     if (themeSelect) themeSelect.value = theme;
@@ -41,7 +44,7 @@
   applyTheme(theme);
   saveTheme(theme);
   dark.addEventListener('change', () => applyTheme(theme));
-  addEventListener('storage', event => { if (event.key === key) applyTheme(event.newValue); });
+  addEventListener('storage', event => { if (event.key === key) { applyTheme(event.newValue); if (event.newValue === 'theme1') saveTheme(theme); } });
 
   const initialize = () => {
     root.classList.add('js');

@@ -13,7 +13,7 @@
   <link rel="manifest" href="/fav-icon/site.webmanifest">
 <script>
   (() => {
-    const themes = ['theme1', 'theme3', 'theme4', 'theme5'];
+    const themes = ['theme2', 'theme3', 'theme4', 'theme5'];
     let theme = 'theme5';
     try {
       theme = [localStorage.getItem('vsc-site-theme-v2'), localStorage.getItem('vsc-site-theme')]
@@ -36,12 +36,12 @@
     --serif: 'DM Serif Display', Georgia, 'Times New Roman', serif;
     --sans: 'DM Sans', 'Open Sans', Arial, sans-serif;
   }
-  :root[data-theme="theme1"] { --bg:#eef7ff; --ink:#122033; --muted:#43596e; --panel:#d2e2f0; --line:#b7cede; --accent:#0a84ff; --button:#cceaff; --button-edge:#64d2ff; --button-ink:#122033; }
+  :root[data-theme="theme2"] { --bg:#eef7ff; --ink:#122033; --muted:#43596e; --panel:#d2e2f0; --line:#b7cede; --accent:#0a84ff; --button:#cceaff; --button-edge:#64d2ff; --button-ink:#122033; }
   :root[data-theme="theme3"] { color-scheme:dark; --bg:#090909; --ink:#fff; --muted:#d6d6d6; --panel:#202020; --line:#686868; --accent:#ffd400; --button:#ffd400; --button-edge:#00e5ff; --button-ink:#090909; --focus:#00e5ff; --fail:#ff6b6b; --fail-ink:#090909; }
   :root[data-theme="theme5"] { --bg:#fff7eb; --ink:#171222; --muted:#493b50; --panel:#fbe0eb; --line:#2b2332; --accent:#d2ff00; --button:#39b8e8; --button-edge:#ee3e91; --button-ink:#171222; --focus:#144dff; --fail:#ee3e91; --fail-ink:#171222; }
   @media (prefers-color-scheme: dark) {
-    :root[data-theme="theme1"] { color-scheme:dark; --bg:#0e1b29; --ink:#edf7ff; --muted:#bacddd; --panel:#20384f; --line:#47617a; --focus:#64d2ff; --button:#20384f; --button-ink:#edf7ff; }
-    :root[data-theme="theme1"] .home-brand img { filter:invert(1); }
+    :root[data-theme="theme2"] { color-scheme:dark; --bg:#0e1b29; --ink:#edf7ff; --muted:#bacddd; --panel:#20384f; --line:#47617a; --focus:#64d2ff; --button:#20384f; --button-ink:#edf7ff; }
+    :root[data-theme="theme2"] .home-brand img { filter:invert(1); }
   }
   :root[data-theme="theme3"] .home-brand img { filter:invert(1); }
   :root[data-theme="theme5"] body {
@@ -131,7 +131,7 @@
   /* Next steps */
   .next { padding: 80px 0 40px; background: #514b51; color: #fffcf3; --line-dark: #817b81; }
   :root[data-theme="theme3"] .next { background: #202020; }
-  :root[data-theme="theme1"] .next { background: #122033; }
+  :root[data-theme="theme2"] .next { background: #122033; }
   :root[data-theme="theme5"] .next { background: #171222; }
   .next .section-head p { color: #e9e3da; }
   .next .eyebrow { color: #d2ff00; }
@@ -160,7 +160,7 @@
   .footer-wave { position: relative; height: clamp(104px, 14vw, 230px); overflow: hidden; background: var(--bg); }
   .next + .footer-wave { background: #514b51; }
   :root[data-theme="theme3"] .next + .footer-wave { background: #202020; }
-  :root[data-theme="theme1"] .next + .footer-wave { background: #122033; }
+  :root[data-theme="theme2"] .next + .footer-wave { background: #122033; }
   :root[data-theme="theme5"] .next + .footer-wave { background: #171222; }
   .footer-wave svg { display: block; width: 100%; height: 100%; overflow: visible; }
   .footer-wave path { fill: none; stroke-width: 4; stroke-linecap: round; stroke-linejoin: round; vector-effect: non-scaling-stroke; transform-box: fill-box; transform-origin: center; animation: wave 8s ease-in-out infinite alternate; }
@@ -229,7 +229,7 @@
 
   /* Theme-specific footer surfaces: lime is reserved for Wild. */
   :root { --footer-bg:#514b51; --footer-ink:#fffcf3; }
-  :root[data-theme="theme1"] { --footer-bg:#122033; --footer-ink:#eef7ff; }
+  :root[data-theme="theme2"] { --footer-bg:#122033; --footer-ink:#eef7ff; }
   :root[data-theme="theme3"] { --footer-bg:#202020; --footer-ink:#ffffff; }
   :root[data-theme="theme4"] { --footer-bg:#514b51; --footer-ink:#fffcf3; }
   :root[data-theme="theme5"] { --footer-bg:#d2ff00; --footer-ink:#171222; }
@@ -283,7 +283,9 @@
 }
 </style>
 <link rel="stylesheet" href="/assets/design-system/tokens.css">
-<link rel="stylesheet" href="/assets/design-system/components.css">
+<link rel="stylesheet" href="/assets/design-system/components.css?v=20261211-win95">
+<link rel="stylesheet" href="/assets/themes/win95.css?v=20261211">
+<script src="/assets/themes/win95.js?v=20261211" defer></script>
 </head>
 <body>
 <a class="skip" href="#main">Skip to main content</a>
@@ -405,7 +407,7 @@
   <div class="container view-controls">
     <fieldset class="theme-control">
       <legend>Color theme</legend>
-      <label><input type="radio" name="color-theme" value="theme1"><span>Clear</span></label>
+      <label><input type="radio" name="color-theme" value="theme2"><span>Win95</span></label>
       <label><input type="radio" name="color-theme" value="theme3"><span>Contrast</span></label>
       <label><input type="radio" name="color-theme" value="theme4"><span>OS7</span></label>
       <label><input type="radio" name="color-theme" value="theme5"><span>Wild</span></label>
@@ -425,7 +427,7 @@
 <script>
   (() => {
     const root = document.documentElement;
-    const themes = ['theme1', 'theme3', 'theme4', 'theme5'];
+    const themes = ['theme2', 'theme3', 'theme4', 'theme5'];
     const key = 'vsc-site-theme-v2';
     const radios = document.querySelectorAll('input[name="color-theme"]');
     const meta = document.querySelector('meta[name="theme-color"]');

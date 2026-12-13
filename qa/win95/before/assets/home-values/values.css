@@ -1,0 +1,129 @@
+/* Scoped to the 2027 proposal; the original homepage keeps its existing styles. */
+.values-home { overflow-wrap: break-word; }
+.values-home .values-hero { padding-block:clamp(48px,7vw,104px) clamp(24px,3vw,40px); }
+.values-home .values-hero .hero-content { width:min(1288px,89.45%); max-width:1100px; margin-inline:auto; padding:0; }
+.values-home .values-hero h1 { max-width:34ch; margin-inline:auto; text-wrap:balance; }
+.values-home .values-support { max-width:55ch; margin:24px auto 32px; font-size:clamp(1rem,1.3vw,1.25rem); line-height:1.65; }
+.values-home .values-section { padding-block:clamp(36px,5vw,72px); border-top:1px solid var(--line); }
+.values-home .values-section[aria-labelledby="values-title"] { border-top:0; padding-top:clamp(16px,2vw,24px); }
+.values-home .values-section h2 { margin-block:0 28px; text-wrap:balance; }
+.values-home .values-grid { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:32px; }
+.values-home .values-services { grid-template-columns:repeat(2,minmax(0,1fr)); }
+.values-home .values-grid h3 { margin-block:0 12px; }
+.values-home .values-grid p { max-width:55ch; margin:0; line-height:1.7; }
+.values-home .values-work { list-style:none; padding:0; margin:0 0 24px; }
+.values-home .values-work li { padding-block:20px; border-top:1px solid var(--line); }
+.values-home .values-work a { display:inline-block; padding-block:8px; font-weight:700; text-underline-offset:.2em; }
+.values-home .values-work p { margin:0; max-width:68ch; }
+.values-home .values-credentials { font-size:clamp(1rem,1.5vw,1.25rem); line-height:1.8; }
+.values-home .values-contact { padding-bottom:64px; }
+.values-home .values-contact p { max-width:55ch; margin-inline:auto; }
+.values-home .values-contact a { margin-top:20px; }
+.values-home a:focus-visible { outline:3px solid var(--focus); outline-offset:4px; }
+@media(max-width:700px) {
+  .values-home .values-grid { grid-template-columns:minmax(0,1fr); gap:28px; }
+  .values-home .values-hero h1 { font-size:clamp(2rem,7vw,2.75rem); line-height:1.2; }
+  .values-home .values-hero .eyebrow { max-width:26ch; margin-inline:auto; }
+  .values-home .values-section h2 { font-size:clamp(1.75rem,7vw,2.5rem); }
+}
+@media(prefers-reduced-motion:reduce) {
+  .values-home *, .values-home *::before, .values-home *::after { scroll-behavior:auto!important; animation:none!important; transition:none!important; }
+}
+
+.values-home .values-hero .eyebrow { display:block; }
+
+/* The longer positioning sentence needs the full centered content measure. */
+.values-home { --type-h1:clamp(2rem,4.31vw,3.875rem); }
+.values-home .values-hero .conversation-link { margin-top:0; }
+
+/* Give proposal sections readable System 7 windows without changing the original. */
+:root[data-theme="theme4"]:not(#vsc-x) .values-home :is(.values-hero, .values-section) {
+  position:relative;
+  box-sizing:border-box!important;
+  width:min(calc(100% - 48px),1288px)!important;
+  margin:32px auto!important;
+  padding:clamp(28px,4vw,48px) clamp(16px,4vw,48px)!important;
+  border:1px solid var(--mac-black)!important;
+  background:var(--mac-white)!important;
+  box-shadow:2px 2px 0 var(--mac-black)!important;
+  color:var(--mac-black)!important;
+}
+:root[data-theme="theme4"] .values-home .values-hero .hero-content { width:100%; }
+:root[data-theme="theme4"] .values-home .values-hero h1 { font-size:clamp(2rem,4.31vw,3.875rem)!important; }
+:root[data-theme="theme4"] .values-home :is(#work,#contact) { padding-top:52px!important; }
+
+.values-home .values-hero .hero-portrait{display:block;margin:0 auto 28px;width:124px;height:124px;object-fit:cover}
+
+/* Layer every sentence in the same grid cell to reserve the tallest line. */
+.support-rotation .support-message{margin:0}
+.support-rotation:not(.rotation-ready) .support-message + .support-message{margin-top:1em}
+.rotation-ready .support-messages{display:grid;perspective:900px}
+.rotation-ready .support-message{grid-area:1/1;opacity:0;visibility:hidden;transform:translateY(.35em) rotateX(-8deg);transition:opacity .8s ease,transform .8s ease,visibility .8s}
+.rotation-ready .support-message.is-current{opacity:1;visibility:visible;transform:none}
+.support-controls{display:flex;justify-content:center;flex-wrap:wrap;gap:8px 20px;margin-top:16px}
+.support-controls[hidden],.support-controls button[hidden]{display:none!important}
+.support-controls button{font:inherit;font-size:.875rem;line-height:1.4;background:none;color:inherit;border:0;border-radius:0;padding:10px 2px;text-decoration:underline;text-underline-offset:.25em;cursor:pointer}
+.support-controls button:focus-visible{outline:3px solid var(--focus);outline-offset:4px}
+@media(prefers-reduced-motion:reduce){.rotation-ready .support-message{transition:none;transform:none}}
+
+/* Fit the supplied VVM component to the existing responsive/theme system. */
+.values-home .vvm-copy,.values-home .vvm-steps,.values-home .vvm-steps>li{min-width:0;max-width:100%}
+.values-home .vvm-steps{grid-template-columns:minmax(0,1fr)}
+.values-home .vvm{--font-serif:var(--serif);--font-sans:var(--sans)}
+:root:not([data-theme="theme5"]) .values-home .vvm{--vvm-plinth:var(--bg)}
+.values-home .vvm-steps li:nth-child(2) .vvm-num,
+.values-home .vvm-steps li:nth-child(3) .vvm-num{color:var(--button-ink)}
+.values-home .vvm-controls button{min-height:44px}
+.values-home .vvm-controls button[hidden]{display:none!important}
+.values-home .vvm.vvm-offscreen *{animation-play-state:paused!important}
+
+/* Consistent sizing for company logos. */
+.values-home .values-work .values-work-logo { display:flex; align-items:center; justify-content:center; width:220px; max-width:100%; height:96px; padding:16px 20px; margin-bottom:16px; box-sizing:border-box; background:transparent; }
+.values-work-logo img { display:block; width:auto; height:auto; max-width:100%; max-height:64px; object-fit:contain; }
+
+/* Experience logos, centered at every viewport size. */
+.values-home .work-logos { border:0; border-top:1px solid var(--line); }
+.work-logos .values-work { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); align-items:center; gap:clamp(24px,4vw,64px); margin:0; }
+.work-logos .values-work li { display:flex; justify-content:center; padding:0; border:0; min-width:0; }
+.values-home .work-logos .values-work-logo { width:100%; max-width:320px; height:140px; padding:12px; margin:0; }
+.work-logos .values-work-logo img { width:100%; max-height:112px; }
+:root[data-theme="theme4"]:not(#vsc-x) .values-home .values-section.work-logos { border:0!important; border-top:1px solid var(--line)!important; box-shadow:none!important; background:transparent!important; }
+@media(max-width:700px) { .work-logos .values-work { grid-template-columns:1fr; gap:24px; } }
+
+.values-home #values-title { text-align:center; }
+
+.work-logos .values-credentials { margin-top:32px; }
+
+/* Homepage heading scale. Keep other pages and theme font families intact. */
+.values-homepage #main {
+  --type-h1:clamp(2.25rem,1.625rem + 3vw,4rem);
+  --type-h2:clamp(1.75rem,1.375rem + 1.8vw,2.75rem);
+  --type-h3:clamp(1.375rem,1.2rem + .8vw,1.75rem);
+}
+.values-homepage #main h1 { --homepage-heading-size:var(--type-h1); }
+.values-homepage #main h2 { --homepage-heading-size:var(--type-h2); }
+.values-homepage #main h3 { --homepage-heading-size:var(--type-h3); }
+/* Existing shared/theme headings use !important; override once at this boundary. */
+html:root body.values-homepage main#main :is(h1,h2,h3) {
+  font-size:var(--homepage-heading-size)!important;
+  line-height:1.2!important;
+  text-wrap:balance;
+}
+.values-homepage .values-support { font-family:var(--sans); font-size:clamp(1.125rem,1rem + .5vw,1.5rem); line-height:1.5; }
+
+/* PDF review: halve the mobile animation's unused copy space. */
+@media(max-width:860px) {
+  .values-homepage .vvm-steps { display:block; position:relative; height:var(--vvm-mobile-copy-height,auto); }
+  .values-homepage .vvm-steps > li { position:absolute; top:0; left:0; width:100%; }
+  .values-homepage .vvm-steps > li.is-active { position:relative; }
+  .values-homepage .vvm-progress { margin-top:16px; }
+}
+/* A fieldset's intrinsic minimum width must not push the tray off-screen. */
+@media(max-width:600px) {
+  .values-homepage .home-footer .view-controls { width:100%; max-width:100%; min-width:0; padding-inline:12px; box-sizing:border-box; }
+  .values-homepage .home-footer .theme-control { width:100%; max-width:100%; min-inline-size:0; margin-inline:0; box-sizing:border-box; }
+  .values-homepage .home-footer .theme-control label { min-width:0; max-width:100%; box-sizing:border-box; }
+}
+
+.values-homepage .values-story { margin:16px 0 0; font-size:1rem; line-height:1.5; }
+.values-homepage .values-story a { text-underline-offset:.2em; }

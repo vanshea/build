@@ -1,0 +1,46 @@
+<!doctype html><html><head><meta charset="utf-8"><title>Win95 verification</title></head><body><h1>Win95 verification</h1><button id="run">Run checks</button><p id="status">Ready</p><pre id="results"></pre><div id="frames"></div><script>
+const widths=[320,375,390,430,768,1024,1440], key='vsc-site-theme-v2';
+const results=[];const delay=ms=>new Promise(r=>setTimeout(r,ms));
+function save(value){localStorage.setItem(key,value);document.cookie=`vsc_site_theme_v2=${value}; Path=/`;}
+async function page(route,width,theme='theme2') {
+ save(theme);const f=document.createElement('iframe'); f.style.cssText=`width:${width}px;height:900px;border:0;display:block`;document.getElementById('frames').replaceChildren(f);
+ await new Promise(resolve=>{f.onload=resolve;f.src=route;setTimeout(resolve,7000)});
+ await Promise.race([f.contentDocument.fonts.ready,delay(1800)]);await delay(120);
+ return {f,d:f.contentDocument,w:f.contentWindow};
+}
+function audit(d,w){
+ const main=d.querySelector('main');const bar=d.querySelector('.w95-taskbar');const tray=d.querySelector('.theme-control');
+ const badImages=[...d.images].filter(i=>i.complete&&!i.naturalWidth&&i.getAttribute('src')).map(i=>i.getAttribute('src'));
+ return {theme:d.documentElement.dataset.theme,overflow:d.documentElement.scrollWidth>w.innerWidth,headingCount:main?.querySelectorAll('h1').length,trayFits:!tray||tray.getBoundingClientRect().right<=w.innerWidth+1,taskbarVisible:!!bar&&w.getComputedStyle(bar).display!=='none',badImages};
+}
+document.getElementById('run').onclick=async()=>{
+ document.getElementById('run').disabled=true;
+ const previous=localStorage.getItem(key), cookie=document.cookie;
+ try {
+ const paths=['/','/experience.html','/studio.html','/access.html','/aidesign/','/work/','/work/case-studies/','/401.html'];
+ for(const width of widths)for(const route of paths){document.getElementById('status').textContent=`Checking ${route} at ${width}px`;
+  const {d,w}=await page(route,width);results.push({route,width,...audit(d,w)});
+ }
+ // All remaining switcher pages get a 375px smoke check.
+ const all=await (await fetch('/qa/win95/pages.json')).json();
+ for(const file of all){const route='/'+file.replace(/^build\//,'');if(paths.includes(route)||route==='/index.html')continue;
+  document.getElementById('status').textContent=`Checking ${route}`;const {d,w}=await page(route,375);results.push({route,width:375,...audit(d,w)});
+ }
+ for(const route of ['/','/experience.html','/work/']){
+  const {d,w}=await page(route,375,'theme1');results.push({test:'migration',route,theme:d.documentElement.dataset.theme,stored:localStorage.getItem(key),radio:d.querySelector('input[value="theme2"]')?.checked});
+ }
+ const {d,w}=await page('/',375);const start=d.querySelector('.w95-start'),panel=d.querySelector('.w95-start-panel');start.click();
+ const first=panel.querySelector('a'),last=panel.querySelector('button');
+ const focusedOnOpen=d.activeElement===first;first.dispatchEvent(new w.KeyboardEvent('keydown',{key:'Tab',shiftKey:true,bubbles:true,cancelable:true}));const backWrap=d.activeElement===last;
+ last.dispatchEvent(new w.KeyboardEvent('keydown',{key:'Tab',bubbles:true,cancelable:true}));const forwardWrap=d.activeElement===first;
+ first.dispatchEvent(new w.KeyboardEvent('keydown',{key:'Escape',bubbles:true,cancelable:true}));const escape=panel.hidden&&d.activeElement===start;
+ start.click();d.querySelector('.w95-scrim').click();const outside=panel.hidden&&d.activeElement===start;
+ results.push({test:'start-menu',focusedOnOpen,backWrap,forwardWrap,escape,outside});
+ for(const theme of ['theme3','theme4','theme5']){
+  const radio=d.querySelector(`input[value="${theme}"]`);radio.click();await delay(80);
+  results.push({test:'leave-win95',theme,chromeRemoved:!d.querySelector('.w95-titlebar,.w95-taskbar'),h2Restored:d.querySelector('#values-title').parentElement.classList.contains('values-section'),stored:localStorage.getItem(key)});
+ }
+ }catch(e){results.push({error:String(e),stack:e.stack})}finally{if(previous)save(previous);else{localStorage.removeItem(key);document.cookie='vsc_site_theme_v2=; Path=/; Max-Age=0';}}
+ document.getElementById('results').textContent=JSON.stringify(results,null,2);document.getElementById('status').textContent='Complete';
+};
+</script></body></html>

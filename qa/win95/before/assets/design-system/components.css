@@ -1,0 +1,67 @@
+
+@import url("../themes/mac-os-7.css");
+
+/* Shared components; loaded after page styles. */
+html body.agency-site .agency-content main h1, html body.agency-site .agency-main h1, html body.agency-home main h1 { font-size:var(--type-h1)!important; line-height:var(--leading-heading)!important; font-weight:400!important; }
+html body.agency-site .agency-content main h2, html body.agency-site .agency-main h2, html body.agency-home main h2 { font-size:var(--type-h2)!important; line-height:var(--leading-heading)!important; font-weight:400!important; }
+html body.agency-site .agency-content main h3, html body.agency-site .agency-main h3, html body.agency-home main h3 { font-size:var(--type-h3)!important; line-height:var(--leading-heading)!important; font-weight:400!important; }
+html body.agency-site .agency-content main h4, html body.agency-site .agency-main h4, html body.agency-home main h4 { font-size:var(--type-h4)!important; line-height:var(--leading-heading)!important; font-weight:400!important; }
+html body.agency-site .agency-content main p, html body.agency-site .agency-main p, html body.agency-home main p,
+html body.agency-site .agency-content main li, html body.agency-site .agency-main li, html body.agency-home main li { font-size:var(--type-body); line-height:var(--leading-body); }
+html body.agency-site .agency-content main .eyebrow, html body.agency-site .agency-main .eyebrow, html body.agency-home main .eyebrow,
+html body.agency-site figcaption, html body.agency-home figcaption { font-size:var(--type-caption)!important; line-height:1.5!important; }
+html body.agency-site .eyebrow, html body.agency-home .eyebrow { font-weight:700!important; }
+html body.agency-site button, html body.agency-home button { font-size:var(--type-control); line-height:1.3; }
+
+.agency-home main > .section { padding-block:var(--space-section); }
+.agency-home .section-heading, .agency-home .practice-intro, .agency-home .about-copy, .agency-home .case-description { display:flex; flex-direction:column; gap:var(--space-3); }
+.agency-home .section-heading { flex-direction:row; gap:var(--space-5); }
+.agency-home .section-heading h2,.agency-home .practice-intro > *,.agency-home .about-copy > *,.agency-home .case-description > * { margin-block:0; }
+.agency-home .eyebrow { margin-block:0 var(--space-2); }
+.role-scope { margin-block:var(--space-5); }
+.role-scope dl { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:var(--space-4); }
+.role-scope dt { font-weight:700; margin-bottom:var(--space-2); }
+.role-scope dd { margin:0; line-height:var(--leading-body); }
+@media(max-width:700px) { .role-scope dl { grid-template-columns:1fr; } .agency-home .section-heading { flex-direction:column; } }
+
+.agency-home .faq p,.agency-home .practice p,.case-study-rich-text,.aide-problem-statement p { max-width:68ch; }
+
+@media(max-width:700px) {
+ .agency-hero .conversation-link { display:flex; width:100%; justify-content:center; box-sizing:border-box; }
+ .agency-home .hero-content { min-width:0; }
+ .home-nav a:focus-visible,.menu-toggle:focus-visible { outline:3px solid var(--focus)!important; outline-offset:4px; }
+}
+
+@media(max-width:700px) {
+ .theme-control label,.theme-control label span,.footer-links a,.recommendations-arrow,.recommendations-nav,summary,.card-fullscreen { min-width:44px; min-height:44px; box-sizing:border-box; }
+ .theme-control label,.footer-links a { display:inline-flex; align-items:center; justify-content:center; }
+ .theme-control label span { display:inline-flex; align-items:center; justify-content:center; }
+ .footer-links { gap:var(--space-3); flex-wrap:wrap; }
+}
+
+@media(prefers-reduced-motion:reduce) {
+ .footer-wave path { animation:none!important; }
+ .recommendations-track,.recommendations-grid { scroll-behavior:auto!important; }
+}
+
+/* VQ-10: shared action variants; navigation and image controls retain structure. */
+html body .button-primary { display:inline-flex; align-items:center; justify-content:center; min-height:48px; padding:var(--space-3) var(--space-4); background:var(--button); color:var(--button-ink)!important; border:2px solid var(--button-edge); font-size:var(--type-control); font-weight:700; line-height:1.3; text-decoration:none; box-sizing:border-box; }
+html body .button-secondary { display:inline-flex; align-items:center; justify-content:center; min-height:44px; padding:var(--space-2) var(--space-3); background:transparent; color:var(--ink); border:1px solid currentColor; font-size:var(--type-control); line-height:1.3; }
+html body .link-text { text-underline-offset:.25em; text-decoration-thickness:1px; }
+html body .link-text:hover { text-decoration-thickness:2px; }
+.theme-control { background:var(--theme-tray); }
+.theme-control label { background:var(--theme-option); }
+.theme-control label:has(input:checked) { background:var(--theme-option-selected); outline:2px solid var(--footer-ink); outline-offset:-3px; }
+.case-study-breadcrumb { color:var(--ink)!important; }
+
+@media(max-width:700px) {
+ html body.agency-site button,html body.agency-home button { min-width:44px!important; min-height:44px!important; }
+ .agency-home .lab-idea-description a,.agency-home .case-caption h3 a,.agency-site .experience-case-link,.agency-site .studio-link a,.case-study-rich-text figcaption a { display:inline-flex; align-items:center; min-height:44px; }
+}
+.case-visual picture,.card-image-shell picture { display:block; width:100%; }
+@media(max-width:700px) { .case-visual picture img { aspect-ratio:4/3; object-fit:contain; } }
+.aide-problem-statement .aide-problem-sources { opacity:var(--source-opacity); }
+@media(max-width:700px) { .case-pair .case-visual picture img { aspect-ratio:3/4; } }
+@media(max-width:700px) {
+ html body.agency-site main a.link-text { display:inline-flex!important; align-items:center; min-height:44px!important; }
+}

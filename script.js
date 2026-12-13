@@ -58,7 +58,7 @@ const themeSwitchers = Array.from(document.querySelectorAll(".theme-switcher"));
 const themeSliders = [];
 const themeStorageKey = "vsc-site-theme-v2";
 const themeCookieKey = "vsc_site_theme_v2";
-const availableThemes = new Set(["theme1", "theme3", "theme4", "theme5"]);
+const availableThemes = new Set(["theme2", "theme3", "theme4", "theme5"]);
 const brandLogoLightImage = document.getElementById("brandLogoLightImage");
 const brandLogoDarkSource = document.getElementById("brandLogoDarkSource");
 const darkBrowserMedia =
@@ -76,7 +76,7 @@ if (brandLogoLightImage) {
 }
 
 function isClearThemeOnDarkBrowser(theme) {
-  return theme === "theme1" && Boolean(darkBrowserMedia?.matches);
+  return false; // Clear has been replaced by the light Win95 theme.
 }
 
 function isDarkBackgroundTheme(theme) {
@@ -165,6 +165,7 @@ function runWithoutThemeTransitions(changeTheme) {
 }
 
 function applyTheme(theme) {
+  if (theme === "theme1") theme = "theme2";
   const resolvedTheme = availableThemes.has(theme) ? theme : "theme5";
   rootEl.dataset.theme = resolvedTheme;
   setResolvedColorScheme(resolvedTheme);
@@ -197,9 +198,7 @@ function saveTheme(theme) {
   }
 
   try {
-    const domain = /(^|\.)vanshea\.com$/i.test(window.location.hostname)
-      ? "; Domain=.vanshea.com"
-      : "";
+    const domain = ""; // Keep Build cookie host-only.
     const secure = window.location.protocol === "https:" ? "; Secure" : "";
     document.cookie = `${themeCookieKey}=${encodeURIComponent(theme)}; Path=/; Max-Age=31536000; SameSite=Lax${domain}${secure}`;
   } catch (error) {
@@ -288,11 +287,11 @@ function enhanceThemeSwitchers() {
 let initialTheme = "theme5";
 try {
   const savedThemes = [
-    readSharedTheme(),
     localStorage.getItem(themeStorageKey),
+    readSharedTheme(),
     localStorage.getItem("vsc-site-theme")
   ];
-  const savedTheme = savedThemes.find((theme) => availableThemes.has(theme));
+  const savedTheme = savedThemes.map(value => value === "theme1" ? "theme2" : value).find((theme) => availableThemes.has(theme));
 
   if (savedTheme) {
     initialTheme = savedTheme;
