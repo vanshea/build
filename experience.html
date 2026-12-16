@@ -70,6 +70,13 @@
 <link rel="stylesheet" href="/assets/design-system/components.css?v=20261211-win95">
 <link rel="stylesheet" href="/assets/themes/win95.css?v=20261211">
 <script src="/assets/themes/win95.js?v=20261211" defer></script>
+  <style>
+    .experience-history { margin-block: 24px; }
+    .experience-history > summary { display: inline-flex; cursor: pointer; min-height: 44px; max-width: 100%; }
+    .experience-history > summary::-webkit-details-marker { display: none; }
+    .experience-history:not([open]) .show-less,
+    .experience-history[open] .show-more { display: none; }
+  </style>
 </head>
   <body class="agency-site"><a class="skip" href="#main">Skip to main content</a>
     <div class="bg-shape bg-shape-a"></div>
@@ -88,7 +95,7 @@
         <h1>Van Shea Sedita</h1>
         <p class="experience-role-title">DESIGNER &amp; INNOVATOR</p>
         <p class="experience-summary">
-          Design leader with 15+ years in mixed financial services and diverse emerging technology, research, and product strategy, focusing on enabling human judgment, agency, and accountability.
+          I’ve spent more than 15 years helping teams design products and services, from commercial banking to emerging technology. I bring research, brand strategy, and hands-on design together to understand what people need and test ideas with them. When I use AI, I keep people in charge of the decisions and accountable for the results.
         </p>
 
         <div class="experience-impact-grid" role="group" aria-label="Selected impact">
@@ -98,7 +105,7 @@
           </div>
           <div class="experience-impact-item">
             <strong>$8M</strong>
-            <span>annual savings identified · M&amp;T Bank</span>
+            <span>estimated annual savings opportunities · M&amp;T Bank</span>
           </div>
           <div class="experience-impact-item">
             <strong>$5M</strong>
@@ -116,7 +123,7 @@
           <p class="experience-role-kicker">Independent Practice</p>
           <h3>Principal &amp; Fractional Design Leader · Van Shea Creative, Newark, DE; May 2024 – Present</h3>
           <ul>
-            <li>Guide design strategy, service models, and brand for consulting, nonprofit, and growth-stage organizations, turning complex ideas into clear narratives and working tools.</li>
+            <li>Help nonprofits, consultants, and growing companies define their brands and design digital services. I use illustration and working prototypes to show clients how an idea could work before they invest in it.</li>
           </ul>
         </article>
 
@@ -125,7 +132,7 @@
           <h3>Service Design Lead · M&amp;T Bank, Wilmington, DE; August 2021 – May 2024</h3>
           <ul>
             <li>Led end-to-end service design across customer, employee, digital, and operational experiences, guiding two cross-functional program teams.</li>
-            <li>Gave a complex lending service a shared operating language through future-state blueprints, aligning leadership vision, operations, and delivery on one direction.</li>
+            <li>Mapped the commercial lending process with customers and employees. The research identified about 40 ways to improve digital tools and day-to-day operations.</li>
           </ul>
           <a class="link-text experience-case-link" href="/work/case-studies/mt-bank-commercial-banking-transformation/">View case study</a>
         </article>
@@ -134,7 +141,8 @@
           <p class="experience-role-kicker">Enterprise UX Strategy</p>
           <h3>User Experience Strategist · Vanguard, Malvern, PA; October 2018 – July 2021</h3>
           <ul>
-            <li>Led design, content, and research strategy for client experience, authentication, security, mobile, and enterprise platforms, building trust into high-stakes moments.</li>
+            <li>Led research, content strategy, and design for mobile and enterprise services, including how clients sign in securely.</li>
+            <li>Introduced workshops and design critiques that helped more than 200 employees review ideas together early in development.</li>
           </ul>
           <a class="link-text experience-case-link" href="/work/case-studies/vanguard-innovation-lab-integration/">View case study</a>
         </article>
@@ -151,19 +159,98 @@
           <p class="experience-role-kicker">Interaction Design</p>
           <h3>Principal User Experience Designer · Capital One, Wilmington, DE; March 2014 – December 2017</h3>
           <ul>
-            <li>Named inventor on gesture-based interaction patent <a href="https://patents.google.com/patent/US20220261083A1" class="link-text">US20220261083A1</a>; built working alternatives that challenged established navigation and interaction assumptions.</li>
+            <li>Designed banking features associated with $10M in new deposits in 30 days.</li>
+            <li>Built and tested ways to navigate by gesture. Named inventor on patent application <a href="https://patents.google.com/patent/US20220261083A1" class="link-text">US20220261083A1</a>.</li>
           </ul>
           <a class="link-text experience-case-link" href="/work/case-studies/capital-one-gesture-patent/">View case study</a>
         </article>
 
-        <article class="experience-role-entry" id="nyu">
-          <p class="experience-role-kicker">Academic Leadership</p>
-          <h3>Adjunct Instructor &amp; Curriculum Advisor · New York University, New York, NY; April 2009 – April 2016</h3>
-          <ul>
-            <li>Co-developed and taught UX curriculum for 60+ students a year, grounded in research, critique, and evidence-based design decisions.</li>
-          </ul>
-          <a class="link-text experience-case-link" href="/work/case-studies/nyu-curriculum-alignment/">View case study</a>
-        </article>
+        <details class="experience-history">
+          <summary class="button-primary btn" data-copy-exclude>
+            <span class="show-more">More Experience</span>
+            <span class="show-less">Less Experience</span>
+          </summary>
+          <article class="experience-role-entry" id="nyu">
+            <p class="experience-role-kicker">Academic Leadership</p>
+            <h3>Adjunct Instructor &amp; Curriculum Advisor · New York University, New York, NY; April 2009 – April 2016</h3>
+            <ul>
+              <li>Co-developed and taught UX curriculum for 60+ students a year, grounded in research, critique, and evidence-based design decisions.</li>
+            </ul>
+            <a class="link-text experience-case-link" href="/work/case-studies/nyu-curriculum-alignment/">View case study</a>
+          </article>
+
+          <article class="experience-role-entry" id="ux-school">
+            <p class="experience-role-kicker">Design Education</p>
+            <h3>Co-Founder &amp; Facilitator · UX School, New York, NY; 2013 – 2015</h3>
+            <ul>
+              <li>Helped UX designers build portfolios through hands-on workshops, individual critiques, and guest lectures.</li>
+            </ul>
+          </article>
+
+          <article class="experience-role-entry" id="van-shea-creative">
+            <p class="experience-role-kicker">Independent Practice</p>
+            <h3>UX &amp; Brand Designer · Van Shea Creative, New York, NY; 2001 – 2014</h3>
+            <ul>
+              <li>Combined user research, brand strategy, and front-end development for clients including IBM, Johnson Research Labs, Annalect, McKinsey &amp; Company, and KPMG.</li>
+            </ul>
+          </article>
+
+          <article class="experience-role-entry" id="sitesimon-get-maid">
+            <p class="experience-role-kicker">Startup Design</p>
+            <h3>Design Lead · SiteSimon &amp; Get Maid, New York, NY; 2011 – 2013</h3>
+            <ul>
+              <li>Led research and brand design for two startups. Built HTML and CSS prototypes to help the teams test their first products.</li>
+            </ul>
+          </article>
+
+          <article class="experience-role-entry" id="house-party">
+            <p class="experience-role-kicker">Creative Leadership</p>
+            <h3>Design Lead &amp; Executive Creative Director · House Party, Irvington, NY; 2009 – 2011</h3>
+            <ul>
+              <li>Managed writers, bloggers, and designers working on client brands, social media, email campaigns, and new business.</li>
+            </ul>
+          </article>
+
+          <article class="experience-role-entry" id="empress-media">
+            <p class="experience-role-kicker">Product &amp; Brand Design</p>
+            <h3>Creative Director · Empress Media Asset Management, New York, NY; 2007 – 2008</h3>
+            <ul>
+              <li>Designed the interface for digital asset management software and refreshed the company’s identity across web, print, and sales materials.</li>
+            </ul>
+          </article>
+
+          <article class="experience-role-entry" id="pace-advertising">
+            <p class="experience-role-kicker">Advertising</p>
+            <h3>Art Director · Pace Advertising, New York, NY; 2002 – 2007</h3>
+            <ul>
+              <li>Developed multimedia campaigns for home builders, combining illustration, animation, photography, and print production.</li>
+            </ul>
+          </article>
+
+          <article class="experience-role-entry" id="fusebox">
+            <p class="experience-role-kicker">Digital Production</p>
+            <h3>Production Manager &amp; Intranet Manager · Fusebox, New York, NY; 1999 – 2001</h3>
+            <ul>
+              <li>Designed the company intranet, maintained client websites, and managed the print production team.</li>
+            </ul>
+          </article>
+
+          <article class="experience-role-entry" id="global-computer-supplies">
+            <p class="experience-role-kicker">Print Design</p>
+            <h3>Production Designer · Global Computer Supplies, New York, NY; 1998 – 1999</h3>
+            <ul>
+              <li>Designed catalog promotions and created templates and standards for typography and color.</li>
+            </ul>
+          </article>
+
+          <article class="experience-role-entry" id="tagg-graphic-productions">
+            <p class="experience-role-kicker">Print Production</p>
+            <h3>Designer &amp; Interim Production Manager · Tagg Graphic Productions, Roslyn, NY; 1996 – 1998</h3>
+            <ul>
+              <li>Produced point-of-purchase displays and helped a team of eight move from manual production to digital tools.</li>
+            </ul>
+          </article>
+        </details>
 
         <h2>Capabilities</h2>
         <ul class="experience-list">
@@ -179,7 +266,10 @@
           <li>LUMA Institute, Certified Facilitator, 2021</li>
           <li>Human Factors International, CXA &amp; CUA, 2014</li>
           <li>Pratt Institute, BFA, Communication Design</li>
-          <li>NAMI Delaware, Board of Directors, 2014 – Present</li>
+          <li>Hofstra University, BA, Liberal Arts</li>
+          <li>NAMI Delaware, Advisory Board and Board of Directors</li>
+          <li>Design and Religion Podcast, Producer &amp; Co-Host, 2024 – Present</li>
+          <li>Red Clay Creek Presbyterian Church, Wellness Center Chair &amp; Convener, 2015 – 2017</li>
         </ul>
 
         <div class="experience-buttons" data-copy-exclude>

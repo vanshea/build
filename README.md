@@ -5,18 +5,22 @@ files at the document root of https://build.vanshea.com, without a `/build/` URL
 prefix. Canonical and social URLs use the build domain; HTML pages carry noindex
 so this review copy does not compete with the production site.
 
-From `/Library/WebServer/Documents`:
+From this repository's root:
 
-- Check both static sites: `npm run static:check`.
-- Create the Build upload package: `npm run build:bundle`.
-- Find it in `docs/releases/build-static-upload/ftp-upload/`.
-- See `docs/STATIC-DOMAIN-DEPLOYMENT.md` for the full deployment and upload lists.
+- Check static links with `python3 .github/scripts/check-static-links.py . --origin https://build.vanshea.com`.
+- For a manual FTP release, run `python3 .github/scripts/package-2027.py`.
+  This replaces `qa/upload-2027/ftp-upload/` and rewrites the four release
+  lists and instructions beside it. Save any local edits there first.
+- Read `qa/upload-2027/BEFORE-UPLOAD.txt` and `WORK-ACCESS-SETUP.md` before
+  uploading. Use `qa/upload-2027/UPLOAD-FILES.txt` as the file list and
+  preserve SiteGround's managed `work/.htaccess`.
 
 Local preview from this folder: `python3 -m http.server 8766 --bind 127.0.0.1`.
 Open http://127.0.0.1:8766/. This previews the same domain-root path structure.
 
 The existing Deploy Build workflow runs when main is pushed or when manually
-started from GitHub Actions. It validates local links before uploading to the
+started from GitHub Actions. It validates local links and uploads directly from
+the checkout using the workflow exclusions. It targets the
 `Siteground Build` environment. Its `DEPLOY_PATH` must be the Build host's
 document root as seen by that FTP account, with a trailing slash. The workflow
 uses the existing FTP_SERVER, FTP_USERNAME, and FTP_PASSWORD secrets.
