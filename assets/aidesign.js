@@ -173,8 +173,6 @@ function resolveAiDesignPrototypePath(src) {
 
 (() => {
   const buttons = Array.from(document.querySelectorAll("[data-aide-linkedin-share]"));
-  if (!buttons.length) return;
-
   function fallbackCopy(text) {
     const field = document.createElement("textarea");
     field.value = text;
@@ -187,6 +185,25 @@ function resolveAiDesignPrototypePath(src) {
     field.remove();
     return copied;
   }
+
+  document.querySelectorAll("[data-copy-share]").forEach((button) => {
+    button.addEventListener("click", async () => {
+      const preview = button.closest(".self-care-share-preview");
+      const link = preview.querySelector("[data-public-link]").href;
+      const status = preview.querySelector('[role="status"]');
+      const withText = button.dataset.copyShare === "text";
+      const statement = button.closest(".aide-problem-statement");
+      const text = withText ? [...statement.querySelectorAll(":scope > h3, :scope > p")]
+        .map(node => node.textContent.trim()).concat(link).join("\n\n") : link;
+      try {
+        if (navigator.clipboard?.writeText) await navigator.clipboard.writeText(text);
+        else if (!fallbackCopy(text)) throw new Error("Copy unavailable");
+        status.textContent = withText ? "Text and link copied." : "Link copied.";
+      } catch {
+        status.textContent = "Copy unavailable. Select the link above and copy it manually.";
+      }
+    });
+  });
 
   buttons.forEach((button) => {
     button.addEventListener("click", () => {

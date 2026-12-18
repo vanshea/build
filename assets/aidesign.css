@@ -1555,3 +1555,12 @@
   margin-top: 14px;
   padding: clamp(20px, 4vw, 48px);
 }
+
+.self-care-share summary::-webkit-details-marker { display: none; }
+.self-care-share summary::after { content: "+"; }
+.self-care-share[open] summary::after { content: "−"; }
+.self-care-share-preview { display: grid; grid-template-columns: minmax(0, 1fr); gap: 12px; margin-top: 16px; max-width: 560px; }
+.self-care-share-preview img { width: 100%; height: auto; }
+.self-care-share-preview [data-public-link] { overflow-wrap: anywhere; white-space: normal; }
+.self-care-share-preview .aide-linkedin-share { color: white; padding-inline: 14px; }
+.self-care-share-preview button { min-height: 44px; }
