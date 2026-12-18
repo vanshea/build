@@ -188,7 +188,7 @@ function resolveAiDesignPrototypePath(src) {
 
   document.querySelectorAll("[data-copy-share]").forEach((button) => {
     button.addEventListener("click", async () => {
-      const preview = button.closest(".self-care-share-preview");
+      const preview = button.closest(".aide-project-share-preview");
       const link = preview.querySelector("[data-public-link]").href;
       const status = preview.querySelector('[role="status"]');
       const withText = button.dataset.copyShare === "text";
