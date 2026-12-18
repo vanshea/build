@@ -1,6 +1,22 @@
 
 @import url("../themes/mac-os-7.css");
 
+@font-face {
+  font-family: "Curiously No Dots";
+  src: url("../fonts/Curiouslyv2NoDots-Bold.woff2") format("woff2"),
+       url("../fonts/Curiouslyv2NoDots-Bold.woff") format("woff");
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+
+html[data-theme] body main#main h1 {
+  font-family: "Curiously No Dots", var(--serif, serif) !important;
+  font-weight: 700 !important;
+  letter-spacing: normal !important;
+  -webkit-font-smoothing: auto;
+}
+
 /* Shared components; loaded after page styles. */
 html body.agency-site .agency-content main h1, html body.agency-site .agency-main h1, html body.agency-home main h1 { font-size:var(--type-h1)!important; line-height:var(--leading-heading)!important; font-weight:400!important; }
 html body.agency-site .agency-content main h2, html body.agency-site .agency-main h2, html body.agency-home main h2 { font-size:var(--type-h2)!important; line-height:var(--leading-heading)!important; font-weight:400!important; }
